@@ -1,0 +1,54 @@
+# ByteCAD.eu
+
+Broncode van de website van ByteCAD, een programma van Byte Company. Statische site zonder build-stap.
+
+## Bestanden
+
+| Bestand | Wat het is |
+|---|---|
+| `index.html` | Homepage |
+| `privacy.html` | Privacyverklaring |
+| `404.html` | Pagina voor adressen die niet bestaan |
+| `css/style.css` | Huisstijl en opmaak |
+| `js/config.js` | Instellingen: Formspree-endpoint en knoppen per editie |
+| `js/main.js` | Menu, formulier en knoppen per editie |
+| `js/opbouw.js` | Scroll-effect in de hero |
+| `assets/img/` | Afbeeldingen, beeldmerk en favicon |
+| `assets/video/` | Video's (nog leeg) |
+| `robots.txt` | Instructies voor zoekmachines |
+| `sitemap.xml` | Pagina's voor zoekmachines |
+
+## Lokaal bekijken
+
+Start in deze map een lokale server en open `http://localhost:8000`:
+
+```sh
+python3 -m http.server 8000
+```
+
+`404.html` gebruikt adressen vanaf de hoofdmap (`/css/style.css`), omdat GitHub Pages die pagina op elk adres kan tonen. Open je het bestand rechtstreeks, dan ontbreekt de opmaak.
+
+## Aanpassen
+
+**Contactformulier.** Het formulier op de homepage (`index.html#contact`) verstuurt berichten en aanmeldingen via Formspree. Het endpoint staat in `js/config.js` bij `formspree`. Het is een eigen formulier voor ByteCAD, los van dat van Byte Company. Zonder geldig endpoint verschijnt er geen formulier. Zonder JavaScript ziet de bezoeker alleen de vraag om JavaScript aan te zetten. Verander je de velden of de dienst, werk dan ook `privacy.html` bij.
+
+**Download- of koopknop toevoegen.** Vul in `js/config.js` bij `free` of `pro` een `url` in. De knop verschijnt in het blok van die editie. Pas dan ook de status in de hero, de toelichting onder de tabel en de veelgestelde vragen aan.
+
+**Schermafbeelding plaatsen.** Zet het bestand in `assets/img/` en voeg in `index.html` toe:
+
+```html
+<img class="schermbeeld" src="assets/img/naam.webp" alt="Beschrijving" width="1600" height="900" loading="lazy">
+```
+
+Gebruik WebP van 1600 pixels breed in de verhouding 16:9.
+
+**Scroll-effect in de hero.** `js/opbouw.js` toont 77 beelden uit `assets/img/opbouw/`: `klein` (1080 px) voor telefoons, `midden` (1200 px) voor gewone schermen en `groot` (1800 px) voor Retina- en andere scherpe schermen. Elke bezoeker laadt één reeks. Ze komen uit de tijdlijn van het voorbeeldmodel in ByteCAD. De teksten van de zes stappen staan in `index.html`; bij welk beeld een stap begint, staat bovenin `js/opbouw.js`. Wie op zijn apparaat minder beweging of databesparing heeft ingesteld, ziet alleen het eindbeeld (beeld 76).
+
+**Privacyverklaring wijzigen.** Pas in `privacy.html` ook de datum bij "Laatst bijgewerkt" aan, en `lastmod` in `sitemap.xml`.
+
+## Huisstijl in het kort
+
+- De kleuren staan als CSS-variabelen bovenin `css/style.css`.
+- Mint (`--mint`) nooit als tekstkleur op een lichte achtergrond. Gebruik daar `--mint-dark`.
+- Het groen van het beeldmerk is alleen voor het beeldmerk.
+- Systeemlettertypen: er worden geen fonts geladen.

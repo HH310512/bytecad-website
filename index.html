@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ByteCAD | 3D-CAD voor iedereen, vanuit de maakindustrie</title>
+<meta name="description" content="Nederlandstalig 3D-CAD-programma dat offline in je browser werkt. Zonder installatie of account, je bestanden blijven lokaal. In ontwikkeling.">
+<link rel="canonical" href="https://bytecad.eu/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bytecad.eu/">
+<meta property="og:site_name" content="ByteCAD">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="ByteCAD: 3D-CAD voor iedereen. Ontwikkeld vanuit de maakindustrie.">
+<meta property="og:description" content="Nederlandstalig 3D-CAD-programma dat offline in je browser werkt. In ontwikkeling.">
+<meta property="og:image" content="https://bytecad.eu/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ByteCAD, 3D-CAD voor iedereen, naast een 3D-model van een gefreesd draagframe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4F7F6">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<script>
+(function(d){
+  d.classList.add("js");
+  /* scroll-effect alleen als de bezoeker beweging toestaat, geen databesparing gebruikt en het venster hoog genoeg is */
+  var c = navigator.connection;
+  if (matchMedia("(prefers-reduced-motion: no-preference) and (min-height: 520px)").matches && !(c && c.saveData)) d.classList.add("beweegt");
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="merk" href="#top"><img src="assets/img/beeldmerk-licht.svg" alt="" width="36" height="40">ByteCAD</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Hoofdmenu">
+      <a href="#mogelijkheden">Mogelijkheden</a>
+      <a href="#praktijk">Praktijkvoorbeeld</a>
+      <a href="#edities">Free en Pro</a>
+      <a href="#maker">Over de maker</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#vragen">Vragen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inhoud">
+
+  <section class="hero donker" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-tekst">
+        <h1>3D-CAD voor iedereen. Ontwikkeld vanuit de maakindustrie.</h1>
+        <p>ByteCAD is een Nederlandstalig <span class="heel">3D-CAD-programma</span>. Je ontwerpt, wijzigt en meet onderdelen in je browser, vanuit één bestand op je eigen computer.</p>
+        <div class="knoppen">
+          <a class="btn btn-mint" href="#mogelijkheden">Bekijk de mogelijkheden</a>
+          <a class="btn btn-rand" href="#pro">Ontdek ByteCAD Pro</a>
+        </div>
+        <p class="hero-status"><strong>In ontwikkeling.</strong> Er is nog niets te downloaden of te koop. <a href="#contact">Blijf op de hoogte</a></p>
+      </div>
+      <div class="podium">
+        <figure class="hero-beeld">
+          <img src="assets/img/opbouw/midden/76.webp" srcset="assets/img/opbouw/midden/76.webp 1200w, assets/img/opbouw/groot/76.webp 1800w" sizes="(max-width:900px) 100vw, 60vw" alt="3D-model van een gefreesd draagframe met boringen, kamers en koelribben, gemaakt in ByteCAD" width="1200" height="833">
+          <canvas id="opbouw" width="1200" height="833" aria-hidden="true"></canvas>
+        </figure>
+        <ol class="opbouw-stappen" aria-label="Zo wordt het model opgebouwd">
+          <li><p class="stap-nr">Stap 1 van 6</p><h2>Eerst de contour</h2><p>Elk onderdeel begint met een schets. Deze contour is de basis van het hele frame.</p></li>
+          <li><p class="stap-nr">Stap 2 van 6</p><h2>Van schets naar volume</h2><p>Eén extrusie maakt van de contour een massief blok. Daarop komt de flens voor het lagerhuis.</p></li>
+          <li><p class="stap-nr">Stap 3 van 6</p><h2>Doorlaat en passingen</h2><p>De doorlaat van Ø80, de lagerpassing van Ø94 en de zitting voor de sensor worden uitgenomen.</p></li>
+          <li><p class="stap-nr">Stap 4 van 6</p><h2>Kamer en vensters</h2><p>De kamer voor de slede gaat trapsgewijs door het frame. In de zijwanden komen vensters met schuine ribben.</p></li>
+          <li><p class="stap-nr">Stap 5 van 6</p><h2>Steunen en koelribben</h2><p>De eindsteun, geleidevlakken en aanslagnokken komen erop. In het kopvlak komen de koelribben.</p></li>
+          <li><p class="stap-nr">Stap 6 van 6</p><h2>Alle gaten erin</h2><p>Van boutcirkel tot voetbevestiging. Het model is klaar, en elke stap pas je later nog aan in de tijdlijn.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hero-loop" aria-hidden="true"></div>
+  </section>
+
+  <section class="venster" aria-labelledby="venster-titel">
+    <div class="wrap">
+      <div class="kop">
+        <h2 id="venster-titel">Hetzelfde model, in ByteCAD zelf</h2>
+        <p>Alle bewerkingen staan onderin in de tijdlijn. Zo kun je een eerdere stap later nog aanpassen.</p>
+      </div>
+      <img src="assets/img/bytecad-venster.webp" srcset="assets/img/bytecad-venster-klein.webp 1100w, assets/img/bytecad-venster.webp 2200w" sizes="(max-width:1280px) 94vw, 1240px" alt="Het programmavenster van ByteCAD met een draagframe, de lijst met schetsen links, eigenschappen rechts en de tijdlijn onderin" width="2200" height="1238" loading="lazy">
+      <p class="bijschrift">Afgebeeld is de volledige versie, inclusief de functies van Pro.</p>
+    </div>
+  </section>
+
+  <section class="voordelen" aria-labelledby="voordelen-titel">
+    <div class="wrap">
+      <h2 class="alleen-lezer" id="voordelen-titel">Voordelen</h2>
+      <ul class="voordelen-lijst">
+        <li><h3>Offline</h3><p>Je opent ByteCAD vanaf je eigen computer. Tijdens het werken is geen internetverbinding nodig.</p></li>
+        <li><h3>Zonder installatie</h3><p>Het hele programma zit in één HTML-bestand dat je in de browser opent.</p></li>
+        <li><h3>Zonder account</h3><p>Je hoeft je niet te registreren of in te loggen.</p></li>
+        <li><h3>Je bestanden blijven lokaal</h3><p>Modellen en tekeningen blijven op je computer. Cloudopslag is niet verplicht.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blok" id="mogelijkheden">
+    <div class="wrap">
+      <div class="kop">
+        <h2>Van eerste schets tot werkplaatstekening</h2>
+        <p>Alles in dit onderdeel hoort bij de gratis editie.</p>
+      </div>
+      <div class="functies">
+        <article class="functie groot">
+          <img class="schermbeeld" src="assets/img/schets.webp" alt="Schets van een montageplaat met maten, cirkels en horizontale en verticale relaties" width="1200" height="675" loading="lazy">
+          <h3>Schetsen en 3D-modelleren</h3>
+          <p>Zet een schets op met maten en relaties en maak er een 3D-vorm van door te extruderen of te wentelen. Daarna voeg je gaten, afrondingen en patronen toe. Eerdere stappen pas je aan in de tijdlijn.</p>
+        </article>
+        <article class="functie groot">
+          <img class="schermbeeld" src="assets/img/step-aanpassen.webp" alt="Geïmporteerd STEP-model waarin een boring van 80 mm is gekozen, met knoppen om hem te verplaatsen, te dichten of de diameter te wijzigen" width="1200" height="675" loading="lazy">
+          <h3>Geïmporteerde STEP-modellen aanpassen</h3>
+          <p>Open de STEP van een klant of leverancier en werk erin verder. Verplaats een vlak of wijzig een gat, ook als je het oorspronkelijke CAD-bestand niet hebt.</p>
+        </article>
+        <article class="functie">
+          <h3>Meten</h3>
+          <p>Meet afstanden en hoeken en lees de diameter van een boring af in het model.</p>
+        </article>
+        <article class="functie">
+          <h3>Samenstellingen</h3>
+          <p>Plaats onderdelen met verbindingen tegen elkaar en controleer of ze overlappen.</p>
+        </article>
+        <article class="functie">
+          <h3>STEP en STL</h3>
+          <p>Importeer en exporteer beide formaten, voor je CAM-pakket of je 3D-printer.</p>
+        </article>
+        <article class="functie breed">
+          <img class="schermbeeld" src="assets/img/tekening.webp" alt="Technische tekening met vooraanzicht, bovenaanzicht, doorsnede A-A, isometrisch aanzicht, maten en titelblok" width="1400" height="990" loading="lazy">
+          <div>
+            <h3>Technische 2D-tekeningen</h3>
+            <p>Maak van je model een tekening voor de werkplaats, met aanzichten, doorsneden, maatvoering, toleranties en een titelblok.</p>
+          </div>
+        </article>
+      </div>
+      <p class="grens"><strong>Wat ByteCAD niet doet:</strong> ByteCAD maakt geen NC-code en doet geen simulatie of plaatwerk. Voor de bewerking gebruik je je eigen CAM-pakket.</p>
+    </div>
+  </section>
+
+  <section class="blok wit" id="praktijk">
+    <div class="wrap praktijk-in">
+      <div class="kop">
+        <h2>Een STEP-bestand, één boring en een nieuwe revisie</h2>
+        <p>Een voorbeeld uit de werkvoorbereiding.</p>
+      </div>
+      <ol class="stappen">
+        <li><h3>Openen</h3><p>Een werkvoorbereider ontvangt een STEP-bestand en opent het in ByteCAD.</p></li>
+        <li><h3>Nameten</h3><p>Eén boring vraagt aandacht. De werkvoorbereider meet de diameter na in het model.</p></li>
+        <li><h3>Aanpassen</h3><p>De boring krijgt de juiste maat, rechtstreeks in het geïmporteerde model.</p></li>
+        <li><h3>Doorgeven aan CAM</h3><p>Het aangepaste onderdeel gaat als STEP naar het CAM-pakket.</p></li>
+        <li class="stap-pro">
+          <div>
+            <h3>Later komt er een nieuwe revisie <span class="editie-label">Pro</span></h3>
+            <p>Welke vlakken zijn anders dan in het vorige model? ByteCAD Pro probeert beide revisies automatisch op elkaar uit te lijnen. Lukt dat niet, dan doe je het zelf. Daarna zie je waar de geometrie is gewijzigd. Wat dat betekent voor de bewerking, beoordeelt de werkvoorbereider zelf.</p>
+          </div>
+          <div>
+            <img class="schermbeeld" src="assets/img/revisies.webp" alt="Twee revisies over elkaar: rood is de oude geometrie, groen de nieuwe" width="1200" height="675" loading="lazy">
+            <p class="bijschrift">Rood is de oude geometrie, groen de nieuwe.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blok" id="edities">
+    <div class="wrap">
+      <div class="kop">
+        <h2>ByteCAD Free en ByteCAD Pro</h2>
+        <p>Free is een complete CAD-omgeving. Pro voegt daar gereedschappen voor de maakindustrie aan toe.</p>
+      </div>
+
+      <div class="edities">
+        <article class="editie" id="free">
+          <h3>ByteCAD Free</h3>
+          <p class="editie-voor">Voor iedereen die wil ontwerpen, thuis, op school of op het werk.</p>
+          <ul class="punten">
+            <li>Schetsen en 3D-modelleren</li>
+            <li>Geïmporteerde STEP-modellen aanpassen</li>
+            <li>Meten en doorsneden maken</li>
+            <li>Samenstellingen</li>
+            <li>Technische 2D-tekeningen met maatvoering en toleranties</li>
+            <li>STEP en STL importeren en exporteren</li>
+          </ul>
+          <p class="editie-prijs"><strong>Gratis.</strong> Free is geen proefversie.</p>
+          <div class="editie-actie" data-editie="free" hidden></div>
+        </article>
+
+        <article class="editie" id="pro">
+          <h3>ByteCAD Pro</h3>
+          <p class="editie-voor">Voor werkvoorbereiders, CNC-programmeurs en engineers. Alles uit Free, plus:</p>
+          <ul class="punten">
+            <li><strong>Maakbaarheidsanalyse.</strong> Zoekt diepe gaten, kleine hoekradii, scherpe binnenhoeken en dunne wanden, met grenzen die je zelf instelt.</li>
+            <li><strong>Modelanalyse.</strong> Geeft een overzicht van de radii en controleert de modelkwaliteit, bijvoorbeeld op open randen.</li>
+            <li><strong>Twee modellen of revisies vergelijken.</strong> Laat zien waar de geometrie verschilt.</li>
+            <li><strong>Toegevoegd en verwijderd materiaal tonen.</strong> Maakt zichtbaar waar materiaal is bijgekomen of weggehaald.</li>
+            <li><strong>STL omzetten naar een bewerkbare solid, met export als STEP.</strong> <span class="label">In ontwikkeling</span></li>
+          </ul>
+          <p class="editie-prijs"><strong>Prijs en voorwaarden volgen.</strong></p>
+          <div class="editie-actie" data-editie="pro" hidden></div>
+        </article>
+      </div>
+      <p class="toelichting">De analyses zijn een hulpmiddel. Een lijst zonder meldingen garandeert geen maakbaarheid; de beoordeling blijft bij jou.</p>
+
+      <div class="vragen vergelijk-blok">
+        <details>
+          <summary>Vergelijk alle functies</summary>
+          <table class="vergelijk" aria-label="Vergelijk alle functies">
+            <thead>
+              <tr><th scope="col">Functie</th><th scope="col">Free</th><th scope="col">Pro</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Offline, zonder installatie of account</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Schetsen en 3D-modelleren</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Geïmporteerde STEP-modellen aanpassen</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Meten</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Doorsneden</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Samenstellingen</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Technische 2D-tekeningen</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Maatvoering en toleranties</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">STEP importeren en exporteren</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">STL importeren en exporteren</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Maakbaarheids&shy;analyse</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">Nee</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Modelanalyse</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">Nee</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Twee modellen of revisies vergelijken</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">Nee</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">Toegevoegd en verwijderd materiaal tonen</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">Nee</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Ja</span></td></tr>
+              <tr><th scope="row">STL omzetten naar een bewerkbare solid, met export als STEP</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">Nee</span></td><td><span class="label">In ontwikkeling</span></td></tr>
+            </tbody>
+          </table>
+          <p class="toelichting">Beide edities zijn nog niet beschikbaar. Het label "In ontwikkeling" in de tabel betekent dat aan die functie zelf nog wordt gebouwd.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok donker" id="maker">
+    <div class="wrap maker-in">
+      <h2>Bedacht vanaf de werkvloer</h2>
+      <div class="maker-tekst">
+        <p>Ik ben Harald, CAD/CAM-programmeur en oprichter van Byte Company. Ik werk al 30 jaar in de hightech maakindustrie.</p>
+        <p>In mijn werk kom ik vaak dezelfde kleine klussen tegen: even een STEP-bestand openen, een maat controleren of een boring aanpassen. Dat vraagt vaak meer stappen dan nodig is.</p>
+        <p>Daarom bouw ik ByteCAD. Ik begin bij wat ik zelf in de praktijk nodig heb. Loop jij ergens tegenaan in jouw werk? <a href="#feedback">Laat het me weten</a>, dan neem ik het mee in de verdere ontwikkeling.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok" id="feedback">
+    <div class="wrap feedback-in">
+      <div>
+        <h2>Wat kost jou onnodig veel tijd?</h2>
+        <p class="intro">Ben je engineer, CNC-programmeur of werkvoorbereider? Dan hoor ik graag hoe jouw werk eruitziet.</p>
+        <ul class="punten">
+          <li>Welke handeling doe je steeds opnieuw, terwijl het sneller zou moeten kunnen?</li>
+          <li>Welke functies mis je in de software die je nu gebruikt?</li>
+        </ul>
+      </div>
+      <div class="contactvlak" id="contact">
+        <noscript><p>Zet JavaScript aan om het formulier te gebruiken.</p></noscript>
+
+        <!-- js/main.js toont het formulier, met het Formspree-endpoint uit js/config.js -->
+        <form id="formulier" method="post" novalidate hidden>
+          <h3>Laat van je horen</h3>
+          <div class="veld">
+            <label for="email">E-mailadres</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="formulier-status">
+          </div>
+          <div class="veld">
+            <label for="bericht">Je ervaring of vraag <span>(niet verplicht)</span></label>
+            <textarea id="bericht" name="bericht" rows="5" aria-describedby="formulier-status"></textarea>
+          </div>
+          <label class="vink"><input type="checkbox" name="updates" value="ja"> <span>Blijf op de hoogte: stuur mij een e-mail als er nieuws is over ByteCAD.</span></label>
+          <input type="hidden" name="_subject" value="ByteCAD.eu: bericht of aanmelding">
+          <div class="lokaas" aria-hidden="true"><label>Laat dit veld leeg <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-pine" type="submit">Versturen</button>
+          <p class="status" id="formulier-status" role="status" hidden></p>
+          <p class="klein">Lees in de <a href="privacy.html">privacyverklaring</a> wat er met je gegevens gebeurt.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok wit" id="vragen">
+    <div class="wrap vragen-in">
+      <h2>Veelgestelde vragen</h2>
+      <div class="vragen">
+        <details>
+          <summary>Heb ik een internetverbinding nodig?</summary>
+          <p>Tijdens het werken niet. ByteCAD is één HTML-bestand dat je vanaf je eigen computer in de browser opent. Zodra ByteCAD beschikbaar is, heb je alleen internet nodig om het bestand te downloaden.</p>
+        </details>
+        <details>
+          <summary>Waar blijven mijn bestanden?</summary>
+          <p>Op je eigen computer. ByteCAD verwerkt je modellen in de browser en stuurt ze niet naar Byte Company of een clouddienst. Je kiest zelf in welke map je een project opslaat.</p>
+        </details>
+        <details>
+          <summary>Bewaart ByteCAD ook iets in mijn browser?</summary>
+          <p>Ja. Tijdens het werken bewaart ByteCAD een herstelkopie van je open project in de opslag van je browser. Na een storing of het sluiten van het tabblad kun je dan verder. In die kopie staan het model, de tekening en geïmporteerde onderdelen. Daarnaast bewaart ByteCAD een kopie en een klein voorbeeldplaatje van de laatste zes projecten die je opende of opsloeg.</p>
+          <p>De herstelkopie blijft staan nadat je je project hebt opgeslagen. Dit kun je zelf wissen:</p>
+          <ul class="punten">
+            <li><strong>Herstelkopie van dit tabblad:</strong> kies Bestand › Nieuw. Een leeg project komt dan in de plaats van de kopie.</li>
+            <li><strong>Recente projecten:</strong> kies Bestand › Recente projecten en klik op het kruisje bij het project.</li>
+            <li><strong>Alles tegelijk:</strong> wis in de instellingen van je browser de opgeslagen sitegegevens. Ook je instellingen van ByteCAD verdwijnen dan. De gegevens van andere websites kunnen ook worden gewist.</li>
+          </ul>
+          <p>Werk je op een gedeelde computer, houd hier dan rekening mee. Sla belangrijk werk altijd op als bestand, want de herstelkopie staat alleen in die ene browser.</p>
+        </details>
+        <details>
+          <summary>Welke bestandsformaten ondersteunt ByteCAD?</summary>
+          <p>Je kunt STEP en STL importeren en exporteren. Projecten bewaar je in het eigen formaat van ByteCAD, met de extensie .bytecad.</p>
+        </details>
+        <details>
+          <summary>Wat is het verschil tussen een STL openen en omzetten?</summary>
+          <p>Een STL beschrijft de vorm van een onderdeel met driehoekjes. In ByteCAD Free kun je zo'n bestand openen. Het model blijft dan een net van driehoekjes. Het bestand vertelt niet welke driehoekjes samen een boring of een vlak vormen.</p>
+          <p>Voor een bewerkbare solid moet die geometrie opnieuw worden opgebouwd. Aan die omzetting wordt gewerkt voor ByteCAD Pro. Het resultaat kun je dan ook als STEP exporteren.</p>
+        </details>
+        <details>
+          <summary>Wat is het verschil tussen Free en Pro?</summary>
+          <p>Met Free kun je volledig ontwerpen: schetsen, modelleren, meten, samenstellen, tekeningen maken en STEP- en STL-bestanden uitwisselen. Free is gratis en geen proefversie. Pro bevat alles uit Free en voegt gereedschappen toe voor maakbaarheid, modelanalyse en het vergelijken van revisies.</p>
+        </details>
+        <details>
+          <summary>Wanneer is ByteCAD beschikbaar?</summary>
+          <p>Dat is nog niet bekend. ByteCAD is in ontwikkeling en wordt eerst verder getest. Een datum noem ik pas als die vaststaat. Ook de prijs en voorwaarden van Pro volgen later.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- js/main.js opent deze pop-up als het formulier is verstuurd -->
+  <dialog class="popup" id="verstuurd" aria-labelledby="verstuurd-kop" aria-describedby="verstuurd-tekst">
+    <h2 id="verstuurd-kop">Verstuurd</h2>
+    <p id="verstuurd-tekst"></p>
+    <form method="dialog"><button class="btn btn-pine" type="submit">Sluiten</button></form>
+  </dialog>
+
+</main>
+
+<footer class="footer donker">
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <a class="merk" href="#top"><img src="assets/img/beeldmerk-donker.svg" alt="" width="36" height="40">ByteCAD</a>
+        <p>Een programma van <a href="https://bytecompany.nl/">Byte Company</a>.</p>
+      </div>
+      <ul>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+    <p class="footer-onder"><span>© 2026 Byte Company</span><span>Noord-Brabant, NL</span><span>KvK 89199073</span></p>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/opbouw.js"></script>
+</body>
+</html>
