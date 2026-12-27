@@ -33,7 +33,9 @@ python3 -m http.server 8000
 
 **Formulieren.** Er zijn twee formulieren, die allebei via Formspree versturen. Het feedbackformulier staat op de homepage (`index.html#feedback`). Het contactformulier staat in `contact.html`; daar melden bezoekers zich ook aan voor updates. De endpoints staan in `js/config.js` bij `formspree.feedback` en `formspree.contact`. Het attribuut `data-formulier` bepaalt welk endpoint een formulier gebruikt. Zonder geldig endpoint verschijnt dat formulier niet. Zonder JavaScript ziet de bezoeker alleen de vraag om JavaScript aan te zetten. Verander je de velden of de dienst, werk dan ook `privacy.html` bij.
 
-**Download- of koopknop toevoegen.** Vul in `js/config.js` bij `free` of `pro` een `url` in. De knop verschijnt in het blok van die editie. Pas dan ook de status in de hero, de toelichting onder de tabel en de veelgestelde vragen aan.
+**Download van ByteCAD Free.** De downloadknop staat in het vlak van Free. De link staat in `js/config.js` bij `free` en wijst naar het bestand `bytecad-free.html` in de nieuwste release op GitHub. Zet bij elke release een bestand met precies die naam, dan blijft de link werken. Verandert de grootte flink, pas dan "ongeveer 40 MB" aan in `index.html`.
+
+**Koopknop voor Pro toevoegen.** Vul in `js/config.js` bij `pro` een `url` in. De knop verschijnt in het vlak van Pro. Pas dan ook de status in de hero, "Prijs en voorwaarden volgen", de toelichting onder de tabel en de veelgestelde vragen aan.
 
 **Schermafbeelding plaatsen.** Zet het bestand in `assets/img/` en voeg in `index.html` toe:
 

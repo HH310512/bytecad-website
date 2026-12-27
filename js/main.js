@@ -43,7 +43,7 @@
     link.className = "btn btn-pine";
     link.href = editie.url;
     link.textContent = editie.tekst;
-    plek.appendChild(link);
+    plek.insertBefore(link, plek.querySelector(".editie-uitleg"));   /* zonder uitleg komt de knop achteraan */
     plek.hidden = false;
   });
 
