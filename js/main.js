@@ -17,6 +17,21 @@
     });
   }
 
+  /* het menu-item van de sectie in beeld licht op. De browser meldt zelf welke sectie de lijn op 40% van het scherm raakt. */
+  if (menu && window.IntersectionObserver) {
+    var kijker = new IntersectionObserver(function(meldingen){
+      meldingen.forEach(function(m){
+        var link = menu.querySelector('a[href="#' + m.target.id + '"]');
+        if (m.isIntersecting) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    }, { rootMargin: "-40% 0px -59.9% 0px" });
+    menu.querySelectorAll('a[href^="#"]').forEach(function(a){
+      var sectie = document.getElementById(a.hash.slice(1));
+      if (sectie) kijker.observe(sectie);
+    });
+  }
+
   /* download- of koopknop per editie, alleen als er een url in config.js staat */
   document.querySelectorAll("[data-editie]").forEach(function(plek){
     var editie = (config.edities || {})[plek.dataset.editie];

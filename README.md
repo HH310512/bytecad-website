@@ -11,7 +11,7 @@ Broncode van de website van ByteCAD, een programma van Byte Company. Statische s
 | `404.html` | Pagina voor adressen die niet bestaan |
 | `css/style.css` | Huisstijl en opmaak |
 | `js/config.js` | Instellingen: Formspree-endpoint en knoppen per editie |
-| `js/main.js` | Menu, formulier en knoppen per editie |
+| `js/main.js` | Menu (met oplichtend item bij het scrollen), formulier en knoppen per editie |
 | `js/opbouw.js` | Scroll-effect in de hero |
 | `assets/img/` | Afbeeldingen, beeldmerk en favicon |
 | `assets/video/` | Video's (nog leeg) |

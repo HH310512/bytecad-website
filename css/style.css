@@ -59,9 +59,11 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;min-height:var(--nav-hoogte)}
 .merk{display:inline-flex;align-items:center;gap:12px;font-size:21px;font-weight:700;letter-spacing:-.02em;text-decoration:none;color:var(--pine)}
 .merk img{width:auto;height:40px}
-.menu{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
-.menu a{font-size:15.5px;font-weight:600;color:var(--slate);text-decoration:none;padding:10px 0}
-.menu a:hover,.menu a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--mint-dark);text-decoration-thickness:2px;text-underline-offset:7px}
+.menu{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin-right:-12px}
+.menu a{font-size:15.5px;font-weight:600;color:var(--slate);text-decoration:none;padding:7px 12px;border-radius:9px;transition:color .5s,background-color .5s}
+.menu a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--mint-dark);text-decoration-thickness:2px;text-underline-offset:7px}
+/* de sectie die in beeld is, zie js/main.js */
+.menu a[aria-current]{color:var(--mint-dark);background-color:var(--mint-tint)}
 .menu-kort a{font-size:15.5px;font-weight:600;color:var(--mint-dark);text-underline-offset:4px;display:inline-block;padding:10px 0}
 .menu-knop{display:none;align-items:center;gap:10px;min-height:44px;padding:8px 14px;background:transparent;border:1px solid var(--rand);border-radius:9px;font:inherit;font-size:15.5px;font-weight:600;color:var(--ink);cursor:pointer}
 
@@ -86,9 +88,10 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
   .menu{width:100%;padding-bottom:14px}
   /* zonder JavaScript staat het menu open: houd ruimte vrij bij een sprong naar #contact */
   html:not(.js) .contactvlak{scroll-margin-top:160px}
-  .js .menu{display:none;flex-direction:column;align-items:stretch;gap:0}
+  .js .menu{display:none;flex-direction:column;align-items:stretch;gap:0;width:calc(100% + 24px);margin-inline:-12px}
   .js .menu.open{display:flex}
-  .js .menu a{padding:13px 2px;border-top:1px solid var(--line);font-size:17px;color:var(--ink)}
+  .js .menu a{padding:13px 12px;border-top:1px solid var(--line);border-radius:0;font-size:17px;color:var(--ink)}
+  .js .menu a[aria-current]{color:var(--mint-dark)}
 }
 @media (max-width:480px){
   .wrap{padding:0 20px}
@@ -100,6 +103,8 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 
 /* ---------- homepage ---------- */
 .blok{padding:104px 0}
+/* na een klik in het menu: de vorige sectie uit beeld en de kop dichter onder de navigatie */
+.blok[id]{scroll-margin-top:-64px}
 .wit{background:var(--wit);border-block:1px solid var(--line)}
 .kop{max-width:44rem;margin-bottom:44px}
 .kop p{margin-top:14px;font-size:18px;color:var(--slate)}
@@ -266,6 +271,7 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 
 @media (max-width:900px){
   .blok{padding:76px 0}
+  .blok[id]{scroll-margin-top:-52px}
   .hero-in{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:44px;padding-bottom:36px;min-height:0}
   .hero-beeld{margin-inline:-12px}
   /* op een klein scherm staat de kop er gewoon boven en blijft alleen het model met de stappen staan */
