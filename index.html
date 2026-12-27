@@ -60,7 +60,7 @@
           <a class="btn btn-mint" href="#mogelijkheden">Bekijk de mogelijkheden</a>
           <a class="btn btn-rand" href="#pro">Ontdek ByteCAD Pro</a>
         </div>
-        <p class="hero-status"><strong>In ontwikkeling.</strong> Er is nog niets te downloaden of te koop. <a href="#contact">Blijf op de hoogte</a></p>
+        <p class="hero-status"><strong>In ontwikkeling.</strong> Er is nog niets te downloaden of te koop. <a href="contact.html">Blijf op de hoogte</a></p>
       </div>
       <div class="podium">
         <figure class="hero-beeld">
@@ -262,24 +262,24 @@
         </ul>
         <p style="margin-top:22px">Een paar zinnen is genoeg. Ik lees elk bericht zelf.</p>
       </div>
-      <div class="contactvlak" id="contact">
+      <div class="contactvlak">
         <noscript><p>Zet JavaScript aan om het formulier te gebruiken.</p></noscript>
 
-        <!-- js/main.js toont het formulier, met het Formspree-endpoint uit js/config.js -->
-        <form id="formulier" method="post" novalidate hidden>
-          <h3>Laat van je horen</h3>
+        <!-- js/main.js toont het formulier, met het Formspree-endpoint voor feedback uit js/config.js -->
+        <form id="formulier" data-formulier="feedback" method="post" novalidate hidden>
+          <h3>Geef je feedback</h3>
           <div class="veld">
-            <label for="email">E-mailadres</label>
-            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="formulier-status">
+            <label for="feedbacktekst">Je feedback</label>
+            <textarea id="feedbacktekst" name="feedback" rows="5" required aria-describedby="formulier-status"></textarea>
           </div>
           <div class="veld">
-            <label for="bericht">Je ervaring of vraag <span>(niet verplicht)</span></label>
-            <textarea id="bericht" name="bericht" rows="5" aria-describedby="formulier-status"></textarea>
+            <label for="email">E-mailadres <span>(niet verplicht)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-uitleg formulier-status">
+            <p class="klein" id="email-uitleg">Vul dit in als je een antwoord wilt.</p>
           </div>
-          <label class="vink"><input type="checkbox" name="updates" value="ja"> <span>Blijf op de hoogte: stuur mij een e-mail als er nieuws is over ByteCAD.</span></label>
-          <input type="hidden" name="_subject" value="ByteCAD.eu: bericht of aanmelding">
+          <input type="hidden" name="_subject" value="Feedback ByteCAD">
           <div class="lokaas" aria-hidden="true"><label>Laat dit veld leeg <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-          <button class="btn btn-pine" type="submit">Versturen</button>
+          <button class="btn btn-pine" type="submit">Feedback versturen</button>
           <p class="status" id="formulier-status" role="status" hidden></p>
           <p class="klein">Lees in de <a href="privacy.html">privacyverklaring</a> wat er met je gegevens gebeurt.</p>
         </form>
@@ -348,7 +348,7 @@
         <p>Een programma van <a href="https://bytecompany.nl/">Byte Company</a>.</p>
       </div>
       <ul>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="contact.html">Contact</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
     </div>

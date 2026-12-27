@@ -44,18 +44,20 @@
     plek.hidden = false;
   });
 
-  /* formulier, alleen als er een Formspree-endpoint in config.js staat */
+  /* formulier voor feedback of contact, alleen als het endpoint ervan in config.js staat */
   var form = document.getElementById("formulier");
-  if (!form || !/^https:\/\/formspree\.io\/f\/\w+$/.test(config.formspree || "")) return;
+  var endpoint = form && (config.formspree || {})[form.dataset.formulier];
+  if (!/^https:\/\/formspree\.io\/f\/\w+$/.test(endpoint || "")) return;
 
+  var isFeedback = form.dataset.formulier === "feedback";
   var email = form.elements.email;
-  var bericht = form.elements.bericht;
-  var updates = form.elements.updates;
+  var bericht = isFeedback ? form.elements.feedback : form.elements.bericht;
+  var updates = form.elements.updates;   /* alleen bij contact */
   var status = document.getElementById("formulier-status");
   var verstuur = form.querySelector("button[type=submit]");
   var popup = document.getElementById("verstuurd");
 
-  form.action = config.formspree;
+  form.action = endpoint;
   form.hidden = false;
 
   var meld = function(tekst, soort){
@@ -72,15 +74,20 @@
   form.addEventListener("submit", function(e){
     e.preventDefault();
     [email, bericht].forEach(function(v){ v.removeAttribute("aria-invalid"); });
-    if (!email.value.trim() || !email.checkValidity()) return fout(email, "Vul een geldig e-mailadres in.");
-    if (!bericht.value.trim() && !updates.checked) return fout(bericht, "Schrijf een bericht of vink aan dat je op de hoogte wilt blijven.");
+    if (isFeedback && !bericht.value.trim()) return fout(bericht, "Vul je feedback in.");
+    /* bij feedback is het e-mailadres niet verplicht, maar als het is ingevuld moet het kloppen */
+    if ((!isFeedback && !email.value.trim()) || !email.checkValidity()) return fout(email, "Vul een geldig e-mailadres in.");
+    if (!isFeedback && !bericht.value.trim() && !updates.checked) return fout(bericht, "Schrijf een bericht of vink aan dat je op de hoogte wilt blijven.");
 
-    var gelukt = !updates.checked ? "Bedankt, je bericht is verstuurd."
+    var gegevens = new FormData(form);
+    if (!email.value.trim()) gegevens.delete("email");
+    var gelukt = isFeedback ? "Bedankt, je feedback is verstuurd."
+      : !updates.checked ? "Bedankt, je bericht is verstuurd."
       : !bericht.value.trim() ? "Bedankt, je aanmelding is verstuurd."
       : "Bedankt, je bericht en aanmelding zijn verstuurd.";
     verstuur.disabled = true;
     meld("Bezig met versturen.", "bezig");
-    fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+    fetch(form.action, { method: "POST", body: gegevens, headers: { Accept: "application/json" } })
       .then(function(r){
         if (!r.ok) throw new Error(String(r.status));
         form.reset();

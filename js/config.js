@@ -1,9 +1,12 @@
 /* Instellingen van de website. Alleen dit bestand aanpassen; laat leeg wat nog niet geldt. */
 window.siteConfig = {
 
-  /* Formspree-endpoint van het eigen formulier van ByteCAD.
-     Niet leeg laten: zonder geldig endpoint verschijnt er geen formulier. */
-  formspree: "https://formspree.io/f/myejlvew",
+  /* Formspree-endpoint per formulier: feedback staat op de homepage, contact op contact.html.
+     Niet leeg laten: zonder geldig endpoint verschijnt dat formulier niet. */
+  formspree: {
+    feedback: "https://formspree.io/f/myejlvew",
+    contact:  "https://formspree.io/f/xnpvozay"
+  },
 
   /* Knop per editie. Zonder url verschijnt er geen knop.
      De url begint met https:// of is een pad in deze map, zoals "download/bestand.html". */

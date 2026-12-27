@@ -86,8 +86,8 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
   .js .menu-knop{display:inline-flex}
   .nav-in{flex-wrap:wrap}
   .menu{width:100%;padding-bottom:14px}
-  /* zonder JavaScript staat het menu open: houd ruimte vrij bij een sprong naar #contact */
-  html:not(.js) .contactvlak{scroll-margin-top:160px}
+  /* zonder JavaScript staat het menu open: houd ruimte vrij bij een sprong naar een sectie */
+  html:not(.js) .blok[id]{scroll-margin-top:84px}
   .js .menu{display:none;flex-direction:column;align-items:stretch;gap:0;width:calc(100% + 24px);margin-inline:-12px}
   .js .menu.open{display:flex}
   .js .menu a{padding:13px 12px;border-top:1px solid var(--line);border-radius:0;font-size:17px;color:var(--ink)}
@@ -268,6 +268,8 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .artikel{max-width:48rem;padding-top:72px;padding-bottom:104px}
 .artikel h2{margin-top:52px;font-size:25px}
 .artikel p,.artikel ul{margin-top:14px}
+.artikel .contactvlak{margin:28px 0}
+.artikel .contactvlak .veld:first-child{margin-top:0}
 
 @media (max-width:900px){
   .blok{padding:76px 0}

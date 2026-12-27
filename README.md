@@ -7,11 +7,12 @@ Broncode van de website van ByteCAD, een programma van Byte Company. Statische s
 | Bestand | Wat het is |
 |---|---|
 | `index.html` | Homepage |
+| `contact.html` | Contactformulier en aanmelden voor updates |
 | `privacy.html` | Privacyverklaring |
 | `404.html` | Pagina voor adressen die niet bestaan |
 | `css/style.css` | Huisstijl en opmaak |
-| `js/config.js` | Instellingen: Formspree-endpoint en knoppen per editie |
-| `js/main.js` | Menu (met oplichtend item bij het scrollen), formulier en knoppen per editie |
+| `js/config.js` | Instellingen: Formspree-endpoint per formulier en knoppen per editie |
+| `js/main.js` | Menu (met oplichtend item bij het scrollen), formulieren en knoppen per editie |
 | `js/opbouw.js` | Scroll-effect in de hero |
 | `assets/img/` | Afbeeldingen, beeldmerk en favicon |
 | `assets/video/` | Video's (nog leeg) |
@@ -30,7 +31,7 @@ python3 -m http.server 8000
 
 ## Aanpassen
 
-**Contactformulier.** Het formulier op de homepage (`index.html#contact`) verstuurt berichten en aanmeldingen via Formspree. Het endpoint staat in `js/config.js` bij `formspree`. Het is een eigen formulier voor ByteCAD, los van dat van Byte Company. Zonder geldig endpoint verschijnt er geen formulier. Zonder JavaScript ziet de bezoeker alleen de vraag om JavaScript aan te zetten. Verander je de velden of de dienst, werk dan ook `privacy.html` bij.
+**Formulieren.** Er zijn twee formulieren, die allebei via Formspree versturen. Het feedbackformulier staat op de homepage (`index.html#feedback`). Het contactformulier staat in `contact.html`; daar melden bezoekers zich ook aan voor updates. De endpoints staan in `js/config.js` bij `formspree.feedback` en `formspree.contact`. Het attribuut `data-formulier` bepaalt welk endpoint een formulier gebruikt. Zonder geldig endpoint verschijnt dat formulier niet. Zonder JavaScript ziet de bezoeker alleen de vraag om JavaScript aan te zetten. Verander je de velden of de dienst, werk dan ook `privacy.html` bij.
 
 **Download- of koopknop toevoegen.** Vul in `js/config.js` bij `free` of `pro` een `url` in. De knop verschijnt in het blok van die editie. Pas dan ook de status in de hero, de toelichting onder de tabel en de veelgestelde vragen aan.
 

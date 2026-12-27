@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | ByteCAD</title>
+<meta name="description" content="Heb je een vraag over ByteCAD of wil je op de hoogte blijven? Stuur me een bericht.">
+<link rel="canonical" href="https://bytecad.eu/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bytecad.eu/contact.html">
+<meta property="og:site_name" content="ByteCAD">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Contact | ByteCAD">
+<meta property="og:description" content="Heb je een vraag over ByteCAD of wil je op de hoogte blijven? Stuur me een bericht.">
+<meta property="og:image" content="https://bytecad.eu/assets/img/og-image.jpg">
+<meta name="theme-color" content="#F4F7F6">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="merk" href="index.html"><img src="assets/img/beeldmerk-licht.svg" alt="" width="40" height="40">ByteCAD</a>
+    <nav class="menu-kort" aria-label="Hoofdmenu"><a href="index.html">Naar de homepage</a></nav>
+  </div>
+</header>
+
+<main id="inhoud" class="wrap">
+  <article class="artikel">
+    <h1>Contact</h1>
+    <p class="intro">Heb je een vraag over ByteCAD of wil je op de hoogte blijven? Stuur me een bericht.</p>
+
+    <div class="contactvlak">
+      <noscript><p>Zet JavaScript aan om het formulier te gebruiken.</p></noscript>
+
+      <!-- js/main.js toont het formulier, met het Formspree-endpoint voor contact uit js/config.js -->
+      <form id="formulier" data-formulier="contact" method="post" novalidate hidden>
+        <div class="veld">
+          <label for="email">E-mailadres</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="formulier-status">
+        </div>
+        <div class="veld">
+          <label for="bericht">Je vraag of bericht <span>(niet verplicht)</span></label>
+          <textarea id="bericht" name="bericht" rows="5" aria-describedby="formulier-status"></textarea>
+        </div>
+        <label class="vink"><input type="checkbox" name="updates" value="ja"> <span>Blijf op de hoogte: stuur mij een e-mail als er nieuws is over ByteCAD.</span></label>
+        <input type="hidden" name="_subject" value="Contact via ByteCAD.eu">
+        <div class="lokaas" aria-hidden="true"><label>Laat dit veld leeg <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-pine" type="submit">Versturen</button>
+        <p class="status" id="formulier-status" role="status" hidden></p>
+        <p class="klein">Lees in de <a href="privacy.html">privacyverklaring</a> wat er met je gegevens gebeurt.</p>
+      </form>
+    </div>
+
+    <p>Wil je feedback geven op ByteCAD? Gebruik dan het <a href="index.html#feedback">feedbackformulier</a>.</p>
+  </article>
+
+  <!-- js/main.js opent deze pop-up als het formulier is verstuurd -->
+  <dialog class="popup" id="verstuurd" aria-labelledby="verstuurd-kop" aria-describedby="verstuurd-tekst">
+    <h2 id="verstuurd-kop">Verstuurd</h2>
+    <p id="verstuurd-tekst"></p>
+    <form method="dialog"><button class="btn btn-pine" type="submit">Sluiten</button></form>
+  </dialog>
+
+</main>
+
+<footer class="footer donker">
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <a class="merk" href="index.html"><img src="assets/img/beeldmerk-donker.svg" alt="" width="36" height="40">ByteCAD</a>
+        <p>Een programma van <a href="https://bytecompany.nl/">Byte Company</a>.</p>
+      </div>
+      <ul>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+    <p class="footer-onder"><span>© 2026 Byte Company</span><span>Noord-Brabant, NL</span><span>KvK 89199073</span></p>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
