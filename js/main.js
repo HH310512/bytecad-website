@@ -19,14 +19,17 @@
 
   /* het menu-item van de sectie in beeld licht op. De browser meldt zelf welke sectie de lijn op 40% van het scherm raakt. */
   if (menu && window.IntersectionObserver) {
+    var links = Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
+    var geraakt = {};
     var kijker = new IntersectionObserver(function(meldingen){
-      meldingen.forEach(function(m){
-        var link = menu.querySelector('a[href="#' + m.target.id + '"]');
-        if (m.isIntersecting) link.setAttribute("aria-current", "true");
-        else link.removeAttribute("aria-current");
+      meldingen.forEach(function(m){ geraakt[m.target.id] = m.isIntersecting; });
+      /* op de grens raakt de lijn even twee secties: dan telt alleen de onderste */
+      var actief = links.filter(function(a){ return geraakt[a.hash.slice(1)]; }).pop();
+      links.forEach(function(a){
+        if (a === actief) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
       });
     }, { rootMargin: "-40% 0px -59.9% 0px" });
-    menu.querySelectorAll('a[href^="#"]').forEach(function(a){
+    links.forEach(function(a){
       var sectie = document.getElementById(a.hash.slice(1));
       if (sectie) kijker.observe(sectie);
     });

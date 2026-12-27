@@ -82,7 +82,8 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .pagina p{margin-top:18px;max-width:56ch;color:var(--slate)}
 .pagina .btn{margin-top:30px}
 
-@media (max-width:900px){
+/* onder deze breedte past het menu niet meer op één regel */
+@media (max-width:1020px){
   .js .menu-knop{display:inline-flex}
   .nav-in{flex-wrap:wrap}
   .menu{width:100%;padding-bottom:14px}
