@@ -42,7 +42,7 @@ python3 -m http.server 8000
 
 Gebruik WebP van 1600 pixels breed in de verhouding 16:9.
 
-**Scroll-effect in de hero.** `js/opbouw.js` toont 77 beelden uit `assets/img/opbouw/`: `klein` (1080 px) voor telefoons, `midden` (1200 px) voor gewone schermen en `groot` (1800 px) voor Retina- en andere scherpe schermen. Elke bezoeker laadt één reeks. Ze komen uit de tijdlijn van het voorbeeldmodel in ByteCAD. De teksten van de zes stappen staan in `index.html`; bij welk beeld een stap begint, staat bovenin `js/opbouw.js`. Wie op zijn apparaat minder beweging of databesparing heeft ingesteld, ziet alleen het eindbeeld (beeld 76).
+**Scroll-effect in de hero.** `js/opbouw.js` toont 77 beelden uit `assets/img/opbouw/`: `klein` (1080 px) voor telefoons, `midden` (1200 px) voor gewone schermen en `groot` (1800 px) voor Retina- en andere scherpe schermen. Elke bezoeker laadt één reeks. Lichte computers krijgen nooit `groot`. Tussen twee beelden in vloeien ze in elkaar over; haalt een apparaat dat niet, dan stopt het overvloeien vanzelf. Hoe lang je scrolt, bepaalt de hoogte van `.beweegt .hero-loop` in `css/style.css`. Ze komen uit de tijdlijn van het voorbeeldmodel in ByteCAD. De teksten van de zes stappen staan in `index.html`; bij welk beeld een stap begint, staat bovenin `js/opbouw.js`. Wie op zijn apparaat minder beweging of databesparing heeft ingesteld, ziet alleen het eindbeeld (beeld 76).
 
 **Privacyverklaring wijzigen.** Pas in `privacy.html` ook de datum bij "Laatst bijgewerkt" aan, en `lastmod` in `sitemap.xml`.
 

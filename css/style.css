@@ -121,7 +121,7 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 
 /* hero met scroll-effect: het beeld blijft staan terwijl .hero-loop voorbijscrolt. Zie js/opbouw.js */
 .beweegt .hero-in{position:sticky;top:var(--nav-hoogte);height:calc(100vh - var(--nav-hoogte));height:calc(100svh - var(--nav-hoogte));min-height:0;padding-block:20px;grid-template-rows:minmax(0,1fr)}
-.beweegt .hero-loop{display:block;height:380vh}
+.beweegt .hero-loop{display:block;height:220vh}
 .beweegt .podium{display:contents}
 .beweegt .hero-tekst,.beweegt .opbouw-stappen{grid-area:1/1}
 .beweegt .hero-beeld{grid-area:1/2}
@@ -274,7 +274,6 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
   .beweegt .hero-tekst{padding:36px 24px 0;transition:none}
   .beweegt .hero.bezig .hero-tekst{opacity:1;transform:none;pointer-events:auto}
   .beweegt .podium{display:flex;flex-direction:column;justify-content:flex-start;gap:20px;position:sticky;top:var(--nav-hoogte);height:calc(100vh - var(--nav-hoogte));height:calc(100svh - var(--nav-hoogte));padding:5vh 24px 24px}
-  .beweegt .hero-loop{height:340vh}
   .beweegt .hero-beeld canvas{max-height:52svh}
   .opbouw-stappen li{align-self:start}
   .opbouw-stappen li>p:last-child{margin-top:12px;font-size:17px}
