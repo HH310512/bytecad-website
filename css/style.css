@@ -78,7 +78,7 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .footer-onder{margin-top:36px;padding-top:20px;border-top:1px solid rgba(127,232,195,.2);display:flex;flex-wrap:wrap;gap:6px 24px;font-size:14.5px}
 
 /* eenvoudige pagina, zoals 404 */
-.pagina{padding:88px 0 112px}
+.pagina{padding-top:88px;padding-bottom:112px}
 .pagina p{margin-top:18px;max-width:56ch;color:var(--slate)}
 .pagina .btn{margin-top:30px}
 
