@@ -20,6 +20,7 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js");</script>
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -28,7 +29,16 @@
 <header class="nav">
   <div class="wrap nav-in">
     <a class="merk" href="index.html"><img src="../assets/img/beeldmerk-licht.svg" alt="" width="40" height="40">ByteCAD</a>
-    <nav class="menu-kort" aria-label="Main menu"><a href="index.html">Go to homepage</a></nav>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <a href="index.html#mogelijkheden">Features</a>
+      <a href="index.html#praktijk">Example</a>
+      <a href="index.html#edities">Free and Pro</a>
+      <a href="index.html#maker">About</a>
+      <a href="index.html#feedback">Feedback</a>
+      <a href="index.html#vragen">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
     <nav class="taal" aria-label="Language">
       <a href="../privacy.html" hreflang="nl">NL<span class="alleen-lezer">: view this page in Dutch</span></a>
       <span class="taal-nu">EN<span class="alleen-lezer">: English, the current language</span></span>
