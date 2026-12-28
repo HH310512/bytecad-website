@@ -57,15 +57,32 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 
 /* navigatie */
 .nav{position:sticky;top:0;z-index:50;background:var(--mist);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;min-height:var(--nav-hoogte)}
+.nav-in{display:flex;align-items:center;gap:16px 28px;min-height:var(--nav-hoogte)}
 .merk{display:inline-flex;align-items:center;gap:12px;font-size:21px;font-weight:700;letter-spacing:-.02em;text-decoration:none;color:var(--pine)}
 .merk img{width:auto;height:40px}
+.nav .merk{flex:none;margin-right:auto}
 .menu{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin-right:-12px}
 .menu a{font-size:15.5px;font-weight:600;color:var(--slate);text-decoration:none;padding:7px 12px;border-radius:9px;transition:color .5s,background-color .5s}
 .menu a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--mint-dark);text-decoration-thickness:2px;text-underline-offset:7px}
 /* de sectie die in beeld is, zie js/main.js */
 .menu a[aria-current]{color:var(--mint-dark);background-color:var(--mint-tint)}
 .menu-kort a{font-size:15.5px;font-weight:600;color:var(--mint-dark);text-underline-offset:4px;display:inline-block;padding:10px 0}
+/* taalknop: de huidige taal is gevuld, de andere is een link naar dezelfde pagina */
+.taal{display:flex;flex:none;border:1px solid var(--rand);border-radius:9px;font-size:15px;font-weight:600;line-height:1}
+.taal>*{display:grid;place-items:center;min-width:38px;min-height:42px;padding:0 8px;text-decoration:none;color:var(--slate)}
+.taal>:first-child{border-radius:8px 0 0 8px}
+.taal>:last-child{border-radius:0 8px 8px 0}
+.taal>.taal-nu{background:var(--pine);color:var(--op-donker)}
+.taal>a:hover{background:var(--mint-tint);color:var(--mint-dark)}
+/* balk op de Nederlandse pagina's voor bezoekers met een andere voorkeurstaal, zie js/main.js */
+.taalmelding{background:var(--mint-tint);color:var(--ink);font-size:15.5px;line-height:1.4}
+.taalmelding .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.taalmelding p{padding:9px 0}
+.taalmelding a{color:var(--mint-dark);font-weight:600;text-underline-offset:3px}
+.taalmelding button{position:relative;flex:none;width:44px;height:44px;margin-right:-14px;border:0;border-radius:9px;background:transparent;color:var(--mint-dark);cursor:pointer}
+.taalmelding button::before,.taalmelding button::after{content:"";position:absolute;left:14px;top:21px;width:16px;height:2px;background:currentColor;transform:rotate(45deg)}
+.taalmelding button::after{transform:rotate(-45deg)}
+.taalmelding button:hover{color:var(--ink)}
 .menu-knop{display:none;align-items:center;gap:10px;min-height:44px;padding:8px 14px;background:transparent;border:1px solid var(--rand);border-radius:9px;font:inherit;font-size:15.5px;font-weight:600;color:var(--ink);cursor:pointer}
 
 /* footer */
@@ -84,10 +101,11 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .pagina .btn{margin-top:30px}
 
 /* onder deze breedte past het menu niet meer op één regel */
-@media (max-width:1020px){
-  .js .menu-knop{display:inline-flex}
-  .nav-in{flex-wrap:wrap}
-  .menu{width:100%;padding-bottom:14px}
+@media (max-width:1120px){
+  .js .menu-knop{display:inline-flex;order:2}
+  .nav-in{flex-wrap:wrap;gap:16px 12px}
+  .taal{order:1}
+  .menu{order:3;width:100%;padding-bottom:14px}
   /* zonder JavaScript staat het menu open: houd ruimte vrij bij een sprong naar een sectie */
   html:not(.js) .blok[id]{scroll-margin-top:84px}
   .js .menu{display:none;flex-direction:column;align-items:stretch;gap:0;width:calc(100% + 24px);margin-inline:-12px}
@@ -97,7 +115,17 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 }
 @media (max-width:480px){
   .wrap{padding:0 20px}
+  /* de link mag over twee regels, zodat logo, link en taalknop naast elkaar passen */
+  .nav-in:has(.menu-kort){flex-wrap:nowrap}
+  .menu-kort a{padding:4px 0;line-height:1.3;text-align:right}
   .pagina{padding-top:72px;padding-bottom:88px}
+}
+@media (max-width:350px){
+  .nav .merk{gap:8px;font-size:17px}
+  .menu-knop{padding-inline:9px}
+  .taal>*{min-width:34px;padding:0 6px}
+  .nav-in:has(.menu-kort){gap:8px}
+  .menu-kort a{font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

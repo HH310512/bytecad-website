@@ -10,22 +10,42 @@
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-<a class="skip" href="#inhoud">Naar de inhoud</a>
+<a class="skip" href="#inhoud" data-en="Skip to content">Naar de inhoud</a>
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="merk" href="/"><img src="/assets/img/beeldmerk-licht.svg" alt="" width="40" height="40">ByteCAD</a>
+    <a class="merk" href="/" data-en-href="/en/"><img src="/assets/img/beeldmerk-licht.svg" alt="" width="40" height="40">ByteCAD</a>
+    <!-- deze pagina heeft geen eigen adres per taal: de taalknop gaat naar de homepage in de andere taal -->
+    <nav class="taal" aria-label="Taal" data-nl>
+      <span class="taal-nu">NL<span class="alleen-lezer">: Nederlands, de huidige taal</span></span>
+      <a href="/en/" hreflang="en" lang="en">EN<span class="alleen-lezer">: go to the English homepage</span></a>
+    </nav>
+    <nav class="taal" aria-label="Language" data-alleen-en hidden>
+      <a href="/" hreflang="nl">NL<span class="alleen-lezer">: go to the Dutch homepage</span></a>
+      <span class="taal-nu">EN<span class="alleen-lezer">: English, the current language</span></span>
+    </nav>
   </div>
 </header>
 <main id="inhoud" class="wrap pagina">
-  <h1>Deze pagina bestaat niet</h1>
-  <p>Het adres klopt niet of de pagina is verplaatst.</p>
-  <a class="btn btn-pine" href="/">Naar de homepage</a>
+  <h1 data-en="This page does not exist">Deze pagina bestaat niet</h1>
+  <p data-en="The address is incorrect or the page has been moved.">Het adres klopt niet of de pagina is verplaatst.</p>
+  <a class="btn btn-pine" href="/" data-en="Go to homepage" data-en-href="/en/">Naar de homepage</a>
 </main>
 <footer class="footer donker">
   <div class="wrap">
-    <p>ByteCAD is een programma van <a href="https://bytecompany.nl/">Byte Company</a>. KvK 89199073.</p>
-    <p><a href="/contact.html">Contact</a></p>
+    <p><span data-en="ByteCAD is a program by">ByteCAD is een programma van</span> <a href="https://bytecompany.nl/">Byte Company</a>. <span data-en="Chamber of Commerce (KvK) no. 89199073.">KvK 89199073.</span></p>
+    <p><a href="/contact.html" data-en-href="/en/contact.html">Contact</a></p>
   </div>
 </footer>
+<script>
+/* GitHub Pages toont dit bestand voor elk adres dat niet bestaat. Onder /en/ wordt alles Engels. */
+if (/^\/en(\/|$)/.test(location.pathname)) {
+  document.documentElement.lang = "en";
+  document.title = "Page not found | ByteCAD";
+  document.querySelectorAll("[data-en]").forEach(function(e){ e.textContent = e.dataset.en; });
+  document.querySelectorAll("[data-en-href]").forEach(function(e){ e.href = e.dataset.enHref; });
+  document.querySelector("[data-nl]").hidden = true;
+  document.querySelector("[data-alleen-en]").hidden = false;
+}
+</script>
 </body>
 </html>

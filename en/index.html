@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ByteCAD | 3D CAD for everyone, built on manufacturing experience</title>
+<meta name="description" content="3D CAD program that works offline in your browser. No installation or account, and your files stay local. ByteCAD Free is free of charge.">
+<link rel="canonical" href="https://bytecad.eu/en/">
+<link rel="alternate" hreflang="nl" href="https://bytecad.eu/">
+<link rel="alternate" hreflang="en" href="https://bytecad.eu/en/">
+<link rel="alternate" hreflang="x-default" href="https://bytecad.eu/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bytecad.eu/en/">
+<meta property="og:site_name" content="ByteCAD">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="ByteCAD: 3D CAD for everyone. Built on manufacturing experience.">
+<meta property="og:description" content="3D CAD program that works offline in your browser. ByteCAD Free is free of charge.">
+<meta property="og:image" content="https://bytecad.eu/assets/img/og-image-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ByteCAD, 3D CAD for everyone, next to a 3D model of a milled support frame">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4F7F6">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<script>
+(function(d){
+  d.classList.add("js");
+  /* scroll effect only if the visitor allows motion, does not save data and the window is tall enough */
+  var c = navigator.connection;
+  if (matchMedia("(prefers-reduced-motion: no-preference) and (min-height: 520px)").matches && !(c && c.saveData)) d.classList.add("beweegt");
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#inhoud">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="merk" href="#top"><img src="../assets/img/beeldmerk-licht.svg" alt="" width="40" height="40">ByteCAD</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <a href="#mogelijkheden">Features</a>
+      <a href="#praktijk">Example</a>
+      <a href="#edities">Free and Pro</a>
+      <a href="#maker">About</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#vragen">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <nav class="taal" aria-label="Language">
+      <a href="../index.html" hreflang="nl">NL<span class="alleen-lezer">: view this page in Dutch</span></a>
+      <span class="taal-nu">EN<span class="alleen-lezer">: English, the current language</span></span>
+    </nav>
+  </div>
+</header>
+
+<main id="inhoud">
+
+  <section class="hero donker" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-tekst">
+        <h1>3D CAD for everyone. Built on manufacturing experience.</h1>
+        <p>ByteCAD is a 3D CAD program that runs in your browser. Design, edit and measure parts from a single file on your own computer.</p>
+        <div class="knoppen">
+          <!-- js/main.js puts the address from js/config.js into every button with data-link -->
+          <a class="btn btn-mint" data-link="proberen" target="_blank" rel="noopener">Try ByteCAD Free<span class="alleen-lezer"> (opens in a new tab)</span></a>
+          <a class="btn btn-rand" href="#free">Download ByteCAD Free</a>
+        </div>
+        <p class="hero-status"><strong>ByteCAD Free is available.</strong> Pro will follow later.</p>
+      </div>
+      <div class="podium">
+        <figure class="hero-beeld">
+          <img src="../assets/img/opbouw/midden/76.webp" srcset="../assets/img/opbouw/midden/76.webp 1200w, ../assets/img/opbouw/groot/76.webp 1800w" sizes="(max-width:900px) 100vw, 60vw" alt="3D model of a milled support frame with bores, pockets and cooling fins, made in ByteCAD" width="1200" height="833">
+          <canvas id="opbouw" width="1200" height="833" aria-hidden="true"></canvas>
+        </figure>
+        <ol class="opbouw-stappen" aria-label="How the model is built">
+          <li><p class="stap-nr">Step 1 of 6</p><h2>Start with the outline</h2><p>Every part starts with a sketch. This outline is the basis of the entire frame.</p></li>
+          <li><p class="stap-nr">Step 2 of 6</p><h2>From sketch to solid</h2><p>A single extrusion turns the outline into a solid block. The flange for the bearing housing is added on top.</p></li>
+          <li><p class="stap-nr">Step 3 of 6</p><h2>Bores and fits</h2><p>The Ø80 through bore, the Ø94 bearing fit and the sensor seat are cut out.</p></li>
+          <li><p class="stap-nr">Step 4 of 6</p><h2>Pocket and windows</h2><p>The pocket for the slide steps down through the frame. Windows with angled ribs are cut into the side walls.</p></li>
+          <li><p class="stap-nr">Step 5 of 6</p><h2>Supports and cooling fins</h2><p>The end support, guide faces and stop blocks are added. Cooling fins are cut into the end face.</p></li>
+          <li><p class="stap-nr">Step 6 of 6</p><h2>All holes in place</h2><p>From bolt circle to foot mounting. The model is finished, and you can still edit every step in the timeline.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hero-loop" aria-hidden="true"></div>
+  </section>
+
+  <section class="venster" aria-labelledby="venster-titel">
+    <div class="wrap">
+      <div class="kop">
+        <h2 id="venster-titel">The same model, in ByteCAD itself</h2>
+        <p>All operations are listed in the timeline at the bottom, so you can still edit an earlier step later.</p>
+      </div>
+      <img src="../assets/img/en/bytecad-venster.webp" srcset="../assets/img/en/bytecad-venster-klein.webp 1100w, ../assets/img/en/bytecad-venster.webp 2200w" sizes="(max-width:1280px) 94vw, 1240px" alt="The ByteCAD program window with a support frame, the list of sketches on the left, properties on the right and the timeline at the bottom" width="2200" height="1238" loading="lazy">
+    </div>
+  </section>
+
+  <section class="voordelen" aria-labelledby="voordelen-titel">
+    <div class="wrap">
+      <h2 class="alleen-lezer" id="voordelen-titel">Benefits</h2>
+      <ul class="voordelen-lijst">
+        <li><h3>Offline</h3><p>Open ByteCAD from your own computer. You don't need an internet connection while you work.</p></li>
+        <li><h3>No installation</h3><p>The entire program is a single HTML file that you open in your browser.</p></li>
+        <li><h3>No account</h3><p>There is no need to register or log in.</p></li>
+        <li><h3>Your files stay local</h3><p>Models and drawings stay on your computer. Cloud storage is not required.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blok" id="mogelijkheden">
+    <div class="wrap">
+      <div class="kop">
+        <h2>From first sketch to workshop drawing</h2>
+        <p>Everything in this section is part of the free edition.</p>
+      </div>
+      <div class="functies">
+        <article class="functie groot">
+          <img class="schermbeeld" src="../assets/img/schets.webp" alt="Sketch of a mounting plate with dimensions, circles and horizontal and vertical constraints" width="1200" height="675" loading="lazy">
+          <h3>Sketching and 3D modelling</h3>
+          <p>Create a sketch with dimensions and constraints, then turn it into a 3D shape by extruding or revolving it. Add holes, fillets and patterns, and edit earlier steps in the timeline.</p>
+        </article>
+        <article class="functie groot">
+          <img class="schermbeeld" src="../assets/img/en/step-aanpassen.webp" alt="Imported STEP model with an 80 mm bore selected and buttons to move it, close it or change its diameter" width="1200" height="675" loading="lazy">
+          <h3>Editing imported STEP models</h3>
+          <p>Open a STEP file from a customer or supplier and carry on working in it. Move a face or change a hole, even without the original CAD file.</p>
+        </article>
+        <article class="functie">
+          <h3>Measuring</h3>
+          <p>Measure distances and angles, and read the diameter of a bore directly from the model.</p>
+        </article>
+        <article class="functie">
+          <h3>Assemblies</h3>
+          <p>Position parts against each other with joints and check whether they overlap.</p>
+        </article>
+        <article class="functie">
+          <h3>STEP and STL</h3>
+          <p>Import and export both formats, for your CAM software or your 3D printer.</p>
+        </article>
+        <article class="functie breed">
+          <img class="schermbeeld" src="../assets/img/en/tekening.webp" alt="Technical drawing with front view, top view, section A-A, isometric view, dimensions and title block" width="1400" height="990" loading="lazy">
+          <div>
+            <h3>2D technical drawings</h3>
+            <p>Turn your model into a workshop drawing with views, sections, dimensions, tolerances and a title block.</p>
+          </div>
+        </article>
+      </div>
+      <p class="grens"><strong>What ByteCAD does not do:</strong> ByteCAD does not generate NC code and does not offer simulation or sheet metal functions. For machining, use your own CAM software.</p>
+    </div>
+  </section>
+
+  <section class="blok wit" id="praktijk">
+    <div class="wrap praktijk-in">
+      <div class="kop">
+        <h2>A STEP file, one bore and a new revision</h2>
+        <p>An example from process planning.</p>
+      </div>
+      <ol class="stappen">
+        <li><h3>Open</h3><p>A process planner receives a STEP file and opens it in ByteCAD.</p></li>
+        <li><h3>Measure</h3><p>One bore needs attention. The process planner checks its diameter in the model.</p></li>
+        <li><h3>Edit</h3><p>The bore is changed to the correct size, directly in the imported model.</p></li>
+        <li><h3>Pass on to CAM</h3><p>The edited part goes to the CAM software as a STEP file.</p></li>
+        <li class="stap-pro">
+          <div>
+            <h3>Later, a new revision arrives <span class="editie-label">Pro</span></h3>
+            <p>Which faces differ from the previous model? ByteCAD Pro tries to align both revisions automatically. If that doesn't work, you align them yourself. You then see where the geometry has changed. What that means for machining is for the process planner to decide.</p>
+          </div>
+          <div>
+            <img class="schermbeeld" src="../assets/img/revisies.webp" alt="Two revisions overlaid: the old geometry in red, the new in green" width="1200" height="675" loading="lazy">
+            <p class="bijschrift">Red is the old geometry, green the new.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blok" id="edities">
+    <div class="wrap">
+      <div class="kop">
+        <h2>ByteCAD Free and ByteCAD Pro</h2>
+        <p>Free is a complete CAD environment. Pro adds tools for manufacturing.</p>
+      </div>
+
+      <div class="edities">
+        <article class="editie" id="free">
+          <h3>ByteCAD Free</h3>
+          <p class="editie-voor">For anyone who wants to design, at home, at school or at work.</p>
+          <ul class="punten">
+            <li>Sketching and 3D modelling</li>
+            <li>Holes, threads and hole patterns</li>
+            <li>Fillets, chamfers and shells</li>
+            <li>Edit earlier steps in the timeline</li>
+            <li>Edit imported STEP models</li>
+            <li>Measuring and section views</li>
+            <li>Assemblies</li>
+            <li>2D technical drawings with dimensions and tolerances</li>
+            <li>Save drawings as DXF or print to PDF</li>
+            <li>Import and export STEP and STL</li>
+            <li>Extensive English manual</li>
+          </ul>
+          <p class="editie-prijs"><strong>Free of charge.</strong> Not a trial version.</p>
+          <!-- js/main.js shows this block if js/config.js contains an address -->
+          <div class="editie-actie" data-blok hidden>
+            <p class="editie-telefoon">ByteCAD runs on a computer. Open this page there to try it.</p>
+            <div class="editie-knoppen">
+              <a class="btn btn-pine" data-link="proberen" target="_blank" rel="noopener">Try it in your browser</a>
+              <a class="btn btn-rand" data-link="download">Download</a>
+            </div>
+            <p class="editie-uitleg"><span class="uitleg-proberen">Opens in a new tab.</span> The download is a single file of less than 50 MB that also works offline.</p>
+          </div>
+        </article>
+
+        <article class="editie" id="pro">
+          <h3>ByteCAD Pro</h3>
+          <p class="editie-voor">For process planners, CNC programmers and engineers.</p>
+          <p class="alles-van-free"><strong>Everything in ByteCAD Free</strong></p>
+          <p class="plus"><span class="alleen-lezer">plus</span></p>
+          <ul class="punten">
+            <li><strong>Manufacturability analysis.</strong> Finds deep holes, small corner radii, sharp internal corners and thin walls, using limits you set.</li>
+            <li><strong>Model analysis.</strong> Lists the radii and checks model quality, for example for open edges.</li>
+            <li><strong>Compare two models or revisions.</strong> Shows where the geometry differs.</li>
+            <li><strong>Show added and removed material.</strong> Highlights where material has been added or removed.</li>
+            <li><strong>Convert STL to an editable solid, with STEP export.</strong> <span class="label">In development</span></li>
+          </ul>
+          <p class="editie-prijs"><strong>Price and terms to follow.</strong></p>
+          <div class="editie-actie" data-blok hidden><a class="btn btn-pine" data-link="pro">Buy ByteCAD Pro</a></div>
+        </article>
+      </div>
+
+      <!-- visible once js/config.js contains an address for the exercises -->
+      <div class="oefeningen" data-blok hidden>
+        <div>
+          <h3>New to ByteCAD? Start with the exercises</h3>
+          <p>Build your first parts step by step. Free, no sign-up.</p>
+        </div>
+        <a class="btn btn-rand" data-link="oefeningen">Download the exercises (PDF)</a>
+      </div>
+      <p class="toelichting">The analyses are an aid. A list without warnings does not guarantee manufacturability; the final judgement is yours.</p>
+
+      <div class="vragen vergelijk-blok">
+        <details>
+          <summary>Compare all features</summary>
+          <table class="vergelijk" aria-label="Compare all features">
+            <thead>
+              <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Offline, no installation or account</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Sketching and 3D modelling</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Holes, threads and hole patterns</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Fillets, chamfers and shells</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Edit earlier steps in the timeline</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Edit imported STEP models</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Measuring</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Section views</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Assemblies</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">2D technical drawings</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Dimensions and tolerances</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Save drawings as DXF or print to PDF</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Import and export STEP</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Import and export STL</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Extensive English manual</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Manufacturability analysis</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Model analysis</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Compare two models or revisions</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Show added and removed material</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Convert STL to an editable solid, with STEP export</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="label">In development</span></td></tr>
+            </tbody>
+          </table>
+          <p class="toelichting">ByteCAD Free is available, Pro will follow later. "In development" in the table means that the feature is still being built.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok donker" id="maker">
+    <div class="wrap maker-in">
+      <h2>Born on the shop floor</h2>
+      <div class="maker-tekst">
+        <p>I'm Harald, CAD/CAM programmer and founder of Byte Company. I have worked in high-tech manufacturing for 30 years.</p>
+        <p>In my work I keep running into the same small jobs: opening a STEP file, checking a dimension or adjusting a bore. They often take more steps than necessary.</p>
+        <p>That's why I'm building ByteCAD. I start with what I need in practice myself. With ByteCAD Free, I'm making the complete CAD basis available free of charge, so you can work with it too.</p>
+        <p>Is there something that slows you down in your work? <a href="#feedback">Let me know</a>, and I'll take it into account as I develop ByteCAD further.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok" id="feedback">
+    <div class="wrap feedback-in">
+      <div>
+        <h2>What do you think of ByteCAD?</h2>
+        <p class="intro">Have you tried ByteCAD Free? I'd love to hear what you think, whether you design professionally or as a hobby.</p>
+        <ul class="punten">
+          <li>What works well, and what could be better?</li>
+          <li>Which feature are you missing?</li>
+          <li>Did something go wrong? Tell me what you were doing and which browser you use.</li>
+        </ul>
+        <p style="margin-top:22px">A few sentences is enough. I read every message myself.</p>
+      </div>
+      <div class="contactvlak">
+        <noscript><p>Turn on JavaScript to use the form.</p></noscript>
+
+        <!-- js/main.js shows the form, with the Formspree endpoint for feedback from js/config.js -->
+        <form id="formulier" data-formulier="feedback" method="post" novalidate hidden>
+          <h3>Give your feedback</h3>
+          <div class="veld">
+            <label for="feedbacktekst">Your feedback</label>
+            <textarea id="feedbacktekst" name="feedback" rows="5" required aria-describedby="formulier-status"></textarea>
+          </div>
+          <div class="veld">
+            <label for="email">Email address <span>(optional)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-uitleg formulier-status">
+            <p class="klein" id="email-uitleg">Fill this in if you'd like a reply.</p>
+          </div>
+          <input type="hidden" name="_subject" value="Feedback ByteCAD (EN)">
+          <div class="lokaas" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-pine" type="submit">Send feedback</button>
+          <p class="status" id="formulier-status" role="status" hidden></p>
+          <p class="klein">Read the <a href="privacy.html">privacy policy</a> to see how your data is used.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok wit" id="vragen">
+    <div class="wrap vragen-in">
+      <h2>Frequently asked questions</h2>
+      <div class="vragen">
+        <details>
+          <summary>Do I need an internet connection?</summary>
+          <p>Not if you have downloaded ByteCAD. It is a single HTML file that you open in your browser from your own computer. You do need internet to download it, or to try it in your browser.</p>
+        </details>
+        <details>
+          <summary>What is the difference between trying and downloading?</summary>
+          <p>The program is the same. Trying it opens a new tab straight away and is a good way to get to know ByteCAD. The download also works offline. Projects don't transfer automatically: save your work as a file first, then open it in the downloaded version.</p>
+        </details>
+        <details>
+          <summary>Where are my files kept?</summary>
+          <p>On your own computer. ByteCAD processes your models in the browser and does not send them to Byte Company or a cloud service. You choose the folder in which a project is saved.</p>
+        </details>
+        <details>
+          <summary>Does ByteCAD store anything in my browser?</summary>
+          <p>Yes. While you work, ByteCAD keeps a recovery copy of your open project in your browser's storage, so you can continue after a crash or after closing the tab. That copy contains the model, the drawing and imported parts. ByteCAD also keeps a copy and a small preview of the last six projects you opened or saved.</p>
+          <p>The recovery copy remains after you save your project. You can delete this data yourself:</p>
+          <ul class="punten">
+            <li><strong>Recovery copy of this tab:</strong> choose File › New. An empty project then replaces the copy.</li>
+            <li><strong>Recent projects:</strong> choose File › Recent projects and click the cross next to the project.</li>
+            <li><strong>Everything at once:</strong> clear the stored site data in your browser settings. This also removes your ByteCAD settings. Data from other websites may be cleared too.</li>
+          </ul>
+          <p>Keep this in mind on a shared computer. Always save important work as a file, because the recovery copy exists only in that one browser.</p>
+        </details>
+        <details>
+          <summary>Which file formats does ByteCAD support?</summary>
+          <p>You can import and export STEP and STL. Projects are saved in ByteCAD's own format, with the extension .bytecad.</p>
+        </details>
+        <details>
+          <summary>What is the difference between opening and converting an STL?</summary>
+          <p>An STL describes the shape of a part with triangles. You can open such a file in ByteCAD Free, but the model remains a mesh of triangles. The file does not say which triangles together form a bore or a face.</p>
+          <p>For an editable solid, that geometry has to be rebuilt. This conversion is being developed for ByteCAD Pro. You will then also be able to export the result as STEP.</p>
+        </details>
+        <details>
+          <summary>What is the difference between Free and Pro?</summary>
+          <p>Free lets you do complete design work: sketching, modelling, measuring, building assemblies, making drawings and exchanging STEP and STL files. It is free of charge and not a trial version. Pro includes everything in Free and adds tools for manufacturability, model analysis and comparing revisions.</p>
+        </details>
+        <details>
+          <summary>When will ByteCAD be available?</summary>
+          <p>You can use ByteCAD Free now, free of charge. Pro will follow later. I'll only give a date once it is certain. The price and terms of Pro will follow then too.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- js/main.js opens this pop-up once the form has been sent -->
+  <dialog class="popup" id="verstuurd" aria-labelledby="verstuurd-kop" aria-describedby="verstuurd-tekst">
+    <h2 id="verstuurd-kop">Sent</h2>
+    <p id="verstuurd-tekst"></p>
+    <form method="dialog"><button class="btn btn-pine" type="submit">Close</button></form>
+  </dialog>
+
+</main>
+
+<footer class="footer donker">
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <a class="merk" href="#top"><img src="../assets/img/beeldmerk-donker.svg" alt="" width="36" height="40">ByteCAD</a>
+        <p>A program by <a href="https://bytecompany.nl/">Byte Company</a>.</p>
+      </div>
+      <ul>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+    <p class="footer-onder"><span>© 2026 Byte Company</span><span>Noord-Brabant, NL</span><span>KvK 89199073</span></p>
+  </div>
+</footer>
+
+<script src="../js/config.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/opbouw.js"></script>
+</body>
+</html>

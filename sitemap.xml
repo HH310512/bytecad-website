@@ -1,15 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bytecad.eu/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bytecad.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bytecad.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bytecad.eu/en/"/>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bytecad.eu/en/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bytecad.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bytecad.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bytecad.eu/en/"/>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://bytecad.eu/contact.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bytecad.eu/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bytecad.eu/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bytecad.eu/en/contact.html"/>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bytecad.eu/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bytecad.eu/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bytecad.eu/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bytecad.eu/en/contact.html"/>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://bytecad.eu/privacy.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bytecad.eu/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bytecad.eu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bytecad.eu/en/privacy.html"/>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bytecad.eu/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bytecad.eu/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bytecad.eu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bytecad.eu/en/privacy.html"/>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

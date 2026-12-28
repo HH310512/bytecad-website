@@ -3,6 +3,56 @@
   var config = window.siteConfig || {};
   var taal = document.documentElement.lang === "en" ? "en" : "nl";
 
+  /* teksten die dit script toont, per taal. Een wijziging altijd in beide talen doorvoeren. */
+  var tekst = {
+    nl: {
+      feedbackLeeg:   "Vul je feedback in.",
+      emailFout:      "Vul een geldig e-mailadres in.",
+      berichtLeeg:    "Schrijf een bericht of vink aan dat je op de hoogte wilt blijven.",
+      bezig:          "Bezig met versturen.",
+      mislukt:        "Versturen is niet gelukt. Probeer het later opnieuw.",
+      dankFeedback:   "Bedankt, je feedback is verstuurd.",
+      dankBericht:    "Bedankt, je bericht is verstuurd.",
+      dankAanmelding: "Bedankt, je aanmelding is verstuurd.",
+      dankBeide:      "Bedankt, je bericht en aanmelding zijn verstuurd."
+    },
+    en: {
+      feedbackLeeg:   "Please enter your feedback.",
+      emailFout:      "Please enter a valid email address.",
+      berichtLeeg:    "Write a message or tick the box to stay informed.",
+      bezig:          "Sending.",
+      mislukt:        "Sending failed. Please try again later.",
+      dankFeedback:   "Thank you, your feedback has been sent.",
+      dankBericht:    "Thank you, your message has been sent.",
+      dankAanmelding: "Thank you, you have been signed up.",
+      dankBeide:      "Thank you, your message and sign-up have been sent."
+    }
+  }[taal];
+
+  /* Nederlandse pagina in een browser met een andere voorkeurstaal: wijs op de Engelse versie, zonder automatisch door te sturen */
+  var engels = document.querySelector('.taal a[hreflang="en"]');
+  var voorkeur = (navigator.languages && navigator.languages[0]) || navigator.language || "nl";
+  if (taal === "nl" && engels && !/^nl\b/i.test(voorkeur)) {
+    var SLEUTEL = "engelse-melding-gesloten", gesloten = false;
+    try { gesloten = localStorage.getItem(SLEUTEL) === "1"; } catch (e) {}
+    if (!gesloten) {
+      var melding = document.createElement("div");
+      melding.className = "taalmelding";
+      melding.lang = "en";
+      melding.setAttribute("role", "region");
+      melding.setAttribute("aria-label", "Language");
+      melding.innerHTML = '<div class="wrap"><p>This website is also available in English. <a hreflang="en">View in English</a></p>' +
+        '<button type="button" aria-label="Close"></button></div>';
+      melding.querySelector("a").href = engels.href;
+      melding.querySelector("button").addEventListener("click", function(){
+        try { localStorage.setItem(SLEUTEL, "1"); } catch (e) {}
+        melding.remove();
+        engels.focus({ preventScroll: true });   /* de knop is weg: geef de focus aan de taalknop */
+      });
+      document.body.insertBefore(melding, document.querySelector(".nav"));
+    }
+  }
+
   /* menu op kleine schermen */
   var knop = document.querySelector(".menu-knop");
   var menu = document.getElementById("menu");
@@ -63,33 +113,33 @@
   form.action = endpoint;
   form.hidden = false;
 
-  var meld = function(tekst, soort){
-    status.textContent = tekst;
+  var meld = function(melding, soort){
+    status.textContent = melding;
     status.className = "status " + soort;
     status.hidden = false;
   };
-  var fout = function(veld, tekst){
+  var fout = function(veld, melding){
     veld.setAttribute("aria-invalid", "true");
-    meld(tekst, "fout");
+    meld(melding, "fout");
     veld.focus();
   };
 
   form.addEventListener("submit", function(e){
     e.preventDefault();
     [email, bericht].forEach(function(v){ v.removeAttribute("aria-invalid"); });
-    if (isFeedback && !bericht.value.trim()) return fout(bericht, "Vul je feedback in.");
+    if (isFeedback && !bericht.value.trim()) return fout(bericht, tekst.feedbackLeeg);
     /* bij feedback is het e-mailadres niet verplicht, maar als het is ingevuld moet het kloppen */
-    if ((!isFeedback && !email.value.trim()) || !email.checkValidity()) return fout(email, "Vul een geldig e-mailadres in.");
-    if (!isFeedback && !bericht.value.trim() && !updates.checked) return fout(bericht, "Schrijf een bericht of vink aan dat je op de hoogte wilt blijven.");
+    if ((!isFeedback && !email.value.trim()) || !email.checkValidity()) return fout(email, tekst.emailFout);
+    if (!isFeedback && !bericht.value.trim() && !updates.checked) return fout(bericht, tekst.berichtLeeg);
 
     var gegevens = new FormData(form);
     if (!email.value.trim()) gegevens.delete("email");
-    var gelukt = isFeedback ? "Bedankt, je feedback is verstuurd."
-      : !updates.checked ? "Bedankt, je bericht is verstuurd."
-      : !bericht.value.trim() ? "Bedankt, je aanmelding is verstuurd."
-      : "Bedankt, je bericht en aanmelding zijn verstuurd.";
+    var gelukt = isFeedback ? tekst.dankFeedback
+      : !updates.checked ? tekst.dankBericht
+      : !bericht.value.trim() ? tekst.dankAanmelding
+      : tekst.dankBeide;
     verstuur.disabled = true;
-    meld("Bezig met versturen.", "bezig");
+    meld(tekst.bezig, "bezig");
     fetch(form.action, { method: "POST", body: gegevens, headers: { Accept: "application/json" } })
       .then(function(r){
         if (!r.ok) throw new Error(String(r.status));
@@ -98,7 +148,7 @@
         return true;
       })
       .catch(function(){
-        meld("Versturen is niet gelukt. Probeer het later opnieuw.", "fout");
+        meld(tekst.mislukt, "fout");
       })
       .then(function(isVerstuurd){
         verstuur.disabled = false;

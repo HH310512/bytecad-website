@@ -28,7 +28,8 @@
   var licht = (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4;
   var pixels = canvas.clientWidth * (devicePixelRatio || 1);
   var reeks = klein && pixels <= 1300 ? ["klein", 1080, 750] : pixels <= 1250 || licht ? ["midden", 1200, 833] : ["groot", 1800, 1250];
-  var pad = "assets/img/opbouw/" + reeks[0] + "/";
+  /* vanaf dit script gerekend, zodat het pad ook klopt voor de pagina's in en/ */
+  var pad = new URL("../assets/img/opbouw/" + reeks[0] + "/", document.currentScript.src).href;
   canvas.width = reeks[1];
   canvas.height = reeks[2];
 
