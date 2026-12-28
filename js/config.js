@@ -11,7 +11,7 @@ window.siteConfig = {
   /* Knop per editie. Zonder url verschijnt er geen knop.
      De url begint met https:// of is een pad in deze map, zoals "download/bestand.html". */
   edities: {
-    free: { tekst: "Download ByteCAD Free", url: "" },
+    free: { tekst: "Download ByteCAD Free", url: "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-free.html" },
     pro:  { tekst: "Koop ByteCAD Pro", url: "" }
   }
 };
