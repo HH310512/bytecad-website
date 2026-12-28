@@ -39,10 +39,11 @@ python3 -m http.server 8000
 
 **Formulieren.** Er zijn twee formulieren, die allebei via Formspree versturen. Het feedbackformulier staat op de homepage (`index.html#feedback`). De Engelse formulieren gebruiken dezelfde endpoints; hun onderwerp eindigt op "(EN)". Het contactformulier staat in `contact.html`; daar melden bezoekers zich ook aan voor updates. De endpoints staan in `js/config.js` bij `formspree.feedback` en `formspree.contact`. Het attribuut `data-formulier` bepaalt welk endpoint een formulier gebruikt. Zonder geldig endpoint verschijnt dat formulier niet. Zonder JavaScript ziet de bezoeker alleen de vraag om JavaScript aan te zetten. Verander je de velden of de dienst, werk dan ook `privacy.html` bij.
 
-**Proberen, downloaden en oefeningen.** De adressen staan per taal in `js/config.js` bij `links`. Elke knop met `data-link` krijgt daar zijn adres vandaan; zonder adres blijft de knop weg.
+**Proberen, downloaden, handleiding en oefeningen.** De adressen staan per taal in `js/config.js` bij `links`. Elke knop met `data-link` krijgt daar zijn adres vandaan; zonder adres blijft de knop weg.
 
 - `proberen` opent ByteCAD in een nieuw tabblad. Tot en met 760 px breed is deze knop verborgen.
 - `download` wijst naar `bytecad-free.html` (Nederlands) en `bytecad-free-en.html` (Engels) in de nieuwste release op GitHub. Zet bij elke release beide bestanden met precies die naam, dan blijven de links werken. Wordt een bestand groter dan 50 MB, pas dan de tekst onder de knoppen aan.
+- `handleiding` wijst naar `handleiding-bytecad-free.pdf` (Nederlands) en `manual-bytecad-free-en.pdf` (Engels) in dezelfde release. De link staat onder de knoppen in het vlak van Free; zonder adres is de regel verborgen. Verandert de grootte, pas dan het aantal MB in de linktekst aan, in `index.html` en `en/index.html`.
 - `oefeningen` is nog leeg. Vul het adres van de PDF in, dan verschijnt het lichtgroene blok onder Free en Pro.
 
 **Koopknop voor Pro toevoegen.** Vul in `js/config.js` bij `pro` een adres in, per taal. De knop verschijnt in het vlak van Pro. Pas dan ook de status in de hero, "Prijs en voorwaarden volgen", de toelichting onder de tabel en de veelgestelde vragen aan.

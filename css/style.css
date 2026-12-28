@@ -245,6 +245,8 @@ html:not(.js) .knoppen [data-link]{display:none}
 .editie-knoppen{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .editie-knoppen .btn{padding-inline:12px}
 .editie-uitleg{margin-top:10px;font-size:14px;line-height:1.5;color:var(--slate)}
+.editie-handleiding{margin-top:6px;font-size:15.5px}
+.editie-handleiding a{display:inline-block;padding:4px 0;color:var(--mint-dark);font-weight:600;text-underline-offset:3px}
 .editie-telefoon{display:none;margin-bottom:14px}
 /* lichtgroen vlak met een knop: oefeningen op de homepage en .feedback-tip op contact.html */
 .oefeningen,.feedback-tip{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px;padding:16px 36px;background:var(--mint-tint);border-radius:16px}
