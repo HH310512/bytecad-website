@@ -195,6 +195,7 @@
             <li>Edit earlier steps in the timeline</li>
             <li>Edit imported STEP models</li>
             <li>Measuring and section views</li>
+            <li>Model analysis: overview of holes and radii, and a check for open edges</li>
             <li>Assemblies</li>
             <li>2D technical drawings with dimensions and tolerances</li>
             <li>Save drawings as DXF or print to PDF</li>
@@ -221,7 +222,6 @@
           <p class="plus"><span class="alleen-lezer">plus</span></p>
           <ul class="punten">
             <li><strong>Manufacturability analysis.</strong> Finds deep holes, small corner radii, sharp internal corners and thin walls, using limits you set.</li>
-            <li><strong>Model analysis.</strong> Lists the radii and checks model quality, for example for open edges.</li>
             <li><strong>Compare two models or revisions.</strong> Shows where the geometry differs.</li>
             <li><strong>Show added and removed material.</strong> Highlights where material has been added or removed.</li>
             <li><strong>Convert STL to an editable solid, with STEP export.</strong> <span class="label">In development</span></li>
@@ -264,8 +264,8 @@
               <tr><th scope="row">Import and export STEP</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
               <tr><th scope="row">Import and export STL</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
               <tr><th scope="row">Extensive English manual</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
+              <tr><th scope="row">Model analysis</th><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
               <tr><th scope="row">Manufacturability analysis</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
-              <tr><th scope="row">Model analysis</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
               <tr><th scope="row">Compare two models or revisions</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
               <tr><th scope="row">Show added and removed material</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="ja" aria-hidden="true"></span><span class="alleen-lezer">Yes</span></td></tr>
               <tr><th scope="row">Convert STL to an editable solid, with STEP export</th><td><span class="nee" aria-hidden="true">–</span><span class="alleen-lezer">No</span></td><td><span class="label">In development</span></td></tr>
@@ -364,7 +364,7 @@
         </details>
         <details>
           <summary>What is the difference between Free and Pro?</summary>
-          <p>Free lets you do complete design work: sketching, modelling, measuring, building assemblies, making drawings and exchanging STEP and STL files. It is free of charge and not a trial version. Pro includes everything in Free and adds tools for manufacturability, model analysis and comparing revisions.</p>
+          <p>Free lets you do complete design work: sketching, modelling, measuring, analysing models, building assemblies, making drawings and exchanging STEP and STL files. It is free of charge and not a trial version. Pro includes everything in Free and adds tools for manufacturability and comparing revisions.</p>
         </details>
         <details>
           <summary>When will ByteCAD be available?</summary>
