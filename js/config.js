@@ -8,10 +8,20 @@ window.siteConfig = {
     contact:  "https://formspree.io/f/xnpvozay"
   },
 
-  /* Knop per editie. Zonder url verschijnt er geen knop.
-     De url begint met https:// of is een pad in deze map, zoals "download/bestand.html". */
-  edities: {
-    free: { tekst: "Download ByteCAD Free", url: "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-free.html" },
-    pro:  { tekst: "Koop ByteCAD Pro", url: "" }
+  /* Adressen van de knoppen, per taal. Zonder adres verschijnt de knop niet; bij oefeningen verdwijnt het hele blok.
+     Gebruik een volledig adres (https://) of een pad vanaf de hoofdmap, zoals "/assets/oefeningen.pdf". */
+  links: {
+    nl: {
+      proberen:   "https://proberen.bytecad.eu/",
+      download:   "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-free.html",
+      oefeningen: "",
+      pro:        ""
+    },
+    en: {
+      proberen:   "https://proberen.bytecad.eu/en/",
+      download:   "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-free-en.html",
+      oefeningen: "",
+      pro:        ""
+    }
   }
 };

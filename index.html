@@ -58,8 +58,9 @@
         <h1>3D-CAD voor iedereen. Ontwikkeld vanuit de maakindustrie.</h1>
         <p>ByteCAD is een Nederlandstalig <span class="heel">3D-CAD-programma</span>. Je ontwerpt, wijzigt en meet onderdelen in je browser, vanuit één bestand op je eigen computer.</p>
         <div class="knoppen">
-          <a class="btn btn-mint" href="#free">Download ByteCAD Free</a>
-          <a class="btn btn-rand" href="#pro">Ontdek ByteCAD Pro</a>
+          <!-- js/main.js zet het adres uit js/config.js in elke knop met data-link -->
+          <a class="btn btn-mint" data-link="proberen" target="_blank" rel="noopener">Probeer ByteCAD Free<span class="alleen-lezer"> (opent in een nieuw tabblad)</span></a>
+          <a class="btn btn-rand" href="#free">Download ByteCAD Free</a>
         </div>
         <p class="hero-status"><strong>ByteCAD Free is beschikbaar.</strong> Pro volgt later.</p>
       </div>
@@ -195,10 +196,14 @@
             <li>Uitgebreide Nederlandstalige handleiding</li>
           </ul>
           <p class="editie-prijs"><strong>Gratis.</strong> Free is geen proefversie.</p>
-          <!-- js/main.js zet de downloadknop voor .editie-uitleg en toont dit blok -->
-          <div class="editie-actie" data-editie="free" hidden>
-            <p class="editie-telefoon">ByteCAD werkt op een computer. Open deze pagina daar om te downloaden.</p>
-            <p class="editie-uitleg">Eén bestand van ongeveer 40 MB. Open het na het downloaden in de browser op je computer.</p>
+          <!-- js/main.js toont dit blok als er een adres in js/config.js staat -->
+          <div class="editie-actie" data-blok hidden>
+            <p class="editie-telefoon">ByteCAD werkt op een computer. Open deze pagina daar om het te proberen.</p>
+            <div class="editie-knoppen">
+              <a class="btn btn-pine" data-link="proberen" target="_blank" rel="noopener">Probeer in je browser</a>
+              <a class="btn btn-rand" data-link="download">Download</a>
+            </div>
+            <p class="editie-uitleg"><span class="uitleg-proberen">Proberen opent een nieuw tabblad.</span> De download is één bestand van minder dan 50 MB, waarmee je ook offline werkt.</p>
           </div>
         </article>
 
@@ -215,8 +220,17 @@
             <li><strong>STL omzetten naar een bewerkbare solid, met export als STEP.</strong> <span class="label">In ontwikkeling</span></li>
           </ul>
           <p class="editie-prijs"><strong>Prijs en voorwaarden volgen.</strong></p>
-          <div class="editie-actie" data-editie="pro" hidden></div>
+          <div class="editie-actie" data-blok hidden><a class="btn btn-pine" data-link="pro">Koop ByteCAD Pro</a></div>
         </article>
+      </div>
+
+      <!-- zichtbaar zodra er bij oefeningen een adres in js/config.js staat -->
+      <div class="oefeningen" data-blok hidden>
+        <div>
+          <h3>Nieuw met ByteCAD? Begin met de oefeningen</h3>
+          <p>Maak stap voor stap je eerste onderdelen. Gratis, zonder aanmelden.</p>
+        </div>
+        <a class="btn btn-rand" data-link="oefeningen">Download de oefeningen (PDF)</a>
       </div>
       <p class="toelichting">De analyses zijn een hulpmiddel. Een lijst zonder meldingen garandeert geen maakbaarheid; de beoordeling blijft bij jou.</p>
 
@@ -311,7 +325,11 @@
       <div class="vragen">
         <details>
           <summary>Heb ik een internetverbinding nodig?</summary>
-          <p>Tijdens het werken niet. ByteCAD is één HTML-bestand dat je vanaf je eigen computer in de browser opent. Je hebt alleen internet nodig om het bestand te downloaden.</p>
+          <p>Niet als je ByteCAD hebt gedownload. Het is één HTML-bestand dat je vanaf je eigen computer in de browser opent. Voor het downloaden en voor het proberen in de browser heb je wel internet nodig.</p>
+        </details>
+        <details>
+          <summary>Wat is het verschil tussen proberen en downloaden?</summary>
+          <p>Het programma is hetzelfde. Proberen gaat meteen in een nieuw tabblad en is handig om kennis te maken. Met de download werk je ook offline. Projecten gaan niet vanzelf mee: sla je werk eerst op als bestand en open het daarna in de gedownloade versie.</p>
         </details>
         <details>
           <summary>Waar blijven mijn bestanden?</summary>

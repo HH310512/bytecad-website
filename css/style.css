@@ -3,6 +3,7 @@
   --pine:#0E3B36;
   --pine-deep:#0A2E29;
   --mint:#7FE8C3;
+  --mint-licht:#A4F0D6;       /* mint bij aanwijzen */
   --mint-tint:#DDF7EC;
   --mint-dark:#14574C;
   --ink:#131A18;
@@ -46,7 +47,7 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 /* knoppen */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 22px;border:1px solid transparent;border-radius:9px;font:inherit;font-size:16px;font-weight:600;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s}
 .btn-mint{background:var(--mint);color:var(--pine-deep)}
-.btn-mint:hover{background:#A4F0D6}
+.btn-mint:hover{background:var(--mint-licht)}
 .btn-pine{background:var(--pine);color:var(--op-donker)}
 .btn-pine:hover{background:var(--mint-dark)}
 .btn-rand{border-color:var(--rand);color:var(--pine)}
@@ -111,6 +112,8 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .kop{max-width:44rem;margin-bottom:44px}
 .kop p{margin-top:14px;font-size:18px;color:var(--slate)}
 .knoppen{display:grid;width:max-content;max-width:100%;gap:12px}
+/* zonder JavaScript heeft deze knop geen adres */
+html:not(.js) .knoppen [data-link]{display:none}
 
 .heel{white-space:nowrap}
 
@@ -211,8 +214,15 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .editie-prijs{margin-top:auto;padding-top:26px}
 .editie-prijs strong{font-size:18px}
 .editie-actie{margin-top:18px}
+.editie-knoppen{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.editie-knoppen .btn{padding-inline:12px}
 .editie-uitleg{margin-top:10px;font-size:14px;line-height:1.5;color:var(--slate)}
 .editie-telefoon{display:none;margin-bottom:14px}
+/* lichtgroen vlak met een knop: oefeningen op de homepage en .feedback-tip op contact.html */
+.oefeningen,.feedback-tip{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px;padding:16px 36px;background:var(--mint-tint);border-radius:16px}
+.oefeningen{padding-block:24px}
+.oefeningen>div{flex:1 1 17rem}
+.oefeningen p{margin-top:6px}
 .label{display:inline-block;padding:2px 9px;border-radius:6px;background:var(--mint-tint);color:var(--mint-dark);font-size:14px;font-weight:600;line-height:1.5}
 .toelichting{margin-top:18px;font-size:15.5px;color:var(--slate);max-width:48rem}
 
@@ -297,7 +307,6 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .artikel p,.artikel ul{margin-top:14px}
 .artikel .contactvlak{margin:28px 0}
 /* verwijzing naar het feedbackformulier op contact.html; de knop springt op smalle schermen onder de tekst */
-.feedback-tip{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px;padding:16px 36px;background:var(--mint-tint);border-radius:16px}
 .feedback-tip>div{flex:1 1 17rem}
 .feedback-tip p{margin-top:0}
 .feedback-tip .btn-rand{color:var(--pine)}
@@ -328,9 +337,18 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 @media (max-width:760px){
   .edities{grid-template-columns:1fr}
   .editie{padding:30px 24px}
+  /* proberen gaat niet op een telefoon: dan is downloaden de hoofdknop */
   .editie-telefoon{display:block}
+  .knoppen [data-link="proberen"],.editie-knoppen [data-link="proberen"],.uitleg-proberen{display:none}
+  .knoppen .btn-rand,.knoppen .btn-rand:hover{border-color:transparent;background:var(--mint);color:var(--pine-deep)}
+  .knoppen .btn-rand:hover{background:var(--mint-licht)}
+  .editie-knoppen{grid-template-columns:1fr}
+  .editie-knoppen .btn-rand{border-color:transparent;background:var(--pine);color:var(--op-donker)}
+  .editie-knoppen .btn-rand:hover{background:var(--mint-dark)}
+  .oefeningen{flex-direction:column;align-items:stretch}
+  .oefeningen>div{flex:none}
   .contactvlak,.stap-pro{padding:28px 24px}
-  .feedback-tip{padding-inline:24px}
+  .oefeningen,.feedback-tip{padding-inline:24px}
 }
 @media (max-width:560px){
   body{font-size:16.5px}

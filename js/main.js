@@ -1,6 +1,7 @@
 (function(){
   "use strict";
   var config = window.siteConfig || {};
+  var taal = document.documentElement.lang === "en" ? "en" : "nl";
 
   /* menu op kleine schermen */
   var knop = document.querySelector(".menu-knop");
@@ -35,16 +36,15 @@
     });
   }
 
-  /* download- of koopknop per editie, alleen als er een url in config.js staat */
-  document.querySelectorAll("[data-editie]").forEach(function(plek){
-    var editie = (config.edities || {})[plek.dataset.editie];
-    if (!editie || !editie.url || /^\s*(javascript|data):/i.test(editie.url)) return;
-    var link = document.createElement("a");
-    link.className = "btn btn-pine";
-    link.href = editie.url;
-    link.textContent = editie.tekst;
-    plek.insertBefore(link, plek.querySelector(".editie-uitleg"));   /* zonder uitleg komt de knop achteraan */
-    plek.hidden = false;
+  /* knoppen met een adres uit config.js. Zonder adres blijft de knop weg, en een blok zonder knoppen ook. */
+  var adressen = (config.links || {})[taal] || {};
+  document.querySelectorAll("[data-link]").forEach(function(knop){
+    var url = adressen[knop.dataset.link];
+    knop.hidden = !url || /^\s*(javascript|data):/i.test(url);
+    if (knop.hidden) return;
+    knop.href = url;
+    var blok = knop.closest("[data-blok]");
+    if (blok) blok.hidden = false;
   });
 
   /* formulier voor feedback of contact, alleen als het endpoint ervan in config.js staat */
