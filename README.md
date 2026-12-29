@@ -42,7 +42,7 @@ python3 -m http.server 8000
 **Proberen, downloaden en oefeningen.** De adressen staan per taal in `js/config.js` bij `links`. Elke knop met `data-link` krijgt daar zijn adres vandaan; zonder adres blijft de knop weg.
 
 - `proberen` opent ByteCAD in een nieuw tabblad. Tot en met 760 px breed is deze knop verborgen.
-- `download` wijst naar `bytecad-free.html` (Nederlands) en `bytecad-free-en.html` (Engels) in de nieuwste release op GitHub. Zet bij elke release beide bestanden met precies die naam, dan blijven de links werken. Wordt een bestand groter dan 50 MB, pas dan de tekst onder de knoppen aan.
+- `download` wijst naar `bytecad-free.html` (Nederlands) en `bytecad-free-en.html` (Engels) in de nieuwste release op GitHub. Zet bij elke release beide bestanden met precies die naam, dan blijven de links werken. Onder de knoppen staat dat de download ongeveer 50 MB is. Wordt een bestand groter dan 55 MB, pas die tekst dan aan.
 - `oefeningen` is nog leeg. Vul het adres van de PDF in, dan verschijnt het lichtgroene blok onder Free en Pro.
 
 **Handleiding.** De handleiding zit in ByteCAD zelf, achter het vraagteken rechtsboven, en is geen losse download. De tekst daarover staat onder de knoppen in het vlak van Free, in `index.html` en `en/index.html`.
