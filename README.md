@@ -47,7 +47,7 @@ python3 -m http.server 8000
 
 **Handleiding.** De handleiding zit in ByteCAD zelf, achter het vraagteken rechtsboven, en is geen losse download. De tekst daarover staat onder de knoppen in het vlak van Free, in `index.html` en `en/index.html`.
 
-**Broncode van Open CASCADE.** Bij de veelgestelde vraag over de techniek staat dat de broncode bij de nieuwste release zit, in `ByteCAD_Kernbronnen_7.6.2.zip`. Voeg die zip dus bij elke nieuwe release toe. Verandert de versie van Open CASCADE, controleer dan of deze zin en de naam van de zip nog kloppen, in `index.html` en `en/index.html`.
+**Broncode van Open CASCADE.** Bij de veelgestelde vraag over de techniek staat dat de broncode bij de nieuwste release zit, in `ByteCAD_Kernbronnen_7.6.2.zip`. Voeg die zip dus bij elke nieuwe release toe. Verandert de versie van Open CASCADE, controleer dan of deze zin en de naam van de zip nog kloppen, in `index.html` en `en/index.html`. De naam van de zip is ook een directe downloadlink: verandert die naam, pas dan ook het adres van de link aan.
 
 **Koopknop voor Pro toevoegen.** Vul in `js/config.js` bij `pro` een adres in, per taal. De knop verschijnt in het vlak van Pro. Pas dan ook de status in de hero, "Prijs en voorwaarden volgen", de toelichting onder de tabel en de veelgestelde vragen aan.
 
