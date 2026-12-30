@@ -14,13 +14,13 @@ window.siteConfig = {
     nl: {
       proberen:   "https://proberen.bytecad.eu/",
       download:   "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-free.html",
-      oefeningen: "",
+      oefeningen: "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-oefenbestanden.zip",
       pro:        ""
     },
     en: {
       proberen:   "https://proberen.bytecad.eu/en/",
       download:   "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-free-en.html",
-      oefeningen: "",
+      oefeningen: "https://github.com/HH310512/bytecad-website/releases/latest/download/bytecad-exercise-files.zip",
       pro:        ""
     }
   }
